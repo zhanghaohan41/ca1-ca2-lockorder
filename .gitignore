@@ -1,0 +1,8 @@
+node_modules/
+build/
+target/
+dist/
+.ci-worktrees/
+.ci-tmp/
+.DS_Store
+coverage/

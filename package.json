@@ -1,0 +1,32 @@
+{
+  "name": "lockorder-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Distributed lock + order platform: auth/order/gateway services, CI/CD evidence pack",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:one": "node scripts/build.mjs",
+    "verify:build": "node scripts/verify-build.mjs",
+    "test": "node --test",
+    "test:unit": "node --test test/lock.test.js",
+    "test:api": "node --test test/api.test.js",
+    "test:e2e": "node --test test/e2e.test.js",
+    "test:ci": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=build/reports/junit.xml",
+    "coverage": "c8 --include=src/lock.js --all --reporter=text --reporter=html --reporter=json-summary --report-dir=build/coverage --check-coverage --lines 100 node --test test/lock.test.js",
+    "contracts:validate": "node scripts/validate-contracts.mjs",
+    "collect:reports": "node scripts/collect-reports.mjs",
+    "ci": "node scripts/ci-local.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "rollback": "node scripts/rollback.mjs",
+    "demo:api": "node scripts/demo-api.mjs",
+    "start": "node services/gateway/src/server.js"
+  },
+  "devDependencies": {
+    "c8": "^10.1.3",
+    "yaml": "^2.9.1"
+  }
+}
