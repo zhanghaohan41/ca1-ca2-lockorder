@@ -35,7 +35,7 @@ function requireNonEmptyString(value, field) {
   if (trimmed === "") {
     throw new LockError(LOCK_ERROR.INVALID, field + " must not be blank", { field });
   }
-  return value;
+  return trimmed;
 }
 
 function requireTtl(ttlMs, minTtlMs, maxTtlMs) {

@@ -43,6 +43,13 @@ describe("A. 输入校验与边界", () => {
     }
   });
 
+  test("normalizes surrounding whitespace in key and owner", () => {
+    const { locks } = manager();
+    const lease = locks.acquire("  order:SKU-1  ", "  u1  ");
+    assert.equal(lease.key, "order:SKU-1");
+    assert.equal(lease.owner, "u1");
+    assert.equal(locks.getOwner("order:SKU-1"), "u1");
+  });
 });
 
 describe("B. 权限与所有权", () => {
