@@ -78,6 +78,7 @@ export function createOrderService({
                 lockOwner: error.owner,
                 expiresAt: error.expiresAt
               },
+              { "retry-after": "1" }
             );
           }
           throw error;
