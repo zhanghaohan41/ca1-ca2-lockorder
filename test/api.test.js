@@ -121,6 +121,12 @@ describe("接口四类路径", () => {
     const malformed = await request(stack.gatewayBase, "/orders", { token: "not-a-token" });
     assert.equal(malformed.status, 401);
 
+    const expired = signToken(
+      { sub: "demo", roles: ["buyer"] },
+      { secret: SECRET, now: Math.floor(Date.now() / 1000) - 7200, ttlSeconds: 60 }
+    );
+    const expiredResponse = await request(stack.gatewayBase, "/orders", { token: expired });
+    assert.equal(expiredResponse.status, 401);
   });
 
   test("423: a SKU that is already locked returns Retry-After", async () => {
