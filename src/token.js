@@ -32,12 +32,17 @@ export function verifyToken(token, options = {}) {
   }
   const [encoded, signature] = parts;
   const expected = sign(encoded, secret);
-  if (signature !== expected) {
+  const providedBuffer = Buffer.from(signature);
+  const expectedBuffer = Buffer.from(expected);
+  if (
+    providedBuffer.length !== expectedBuffer.length ||
+    !crypto.timingSafeEqual(providedBuffer, expectedBuffer)
+  ) {
     return null;
   }
   try {
     const payload = JSON.parse(Buffer.from(encoded, "base64url").toString("utf8"));
-    if (!payload) {
+    if (!payload || typeof payload.exp !== "number" || payload.exp <= now) {
       return null;
     }
     return payload;
