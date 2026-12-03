@@ -1,0 +1,173 @@
+openapi: 3.0.3
+info:
+  title: Order Service API
+  version: 1.0.0
+  description: Creates orders while holding a per-SKU TTL lock; returns 423 on contention.
+servers:
+  - url: http://localhost:4102
+    description: direct service port
+paths:
+  /health:
+    get:
+      operationId: orderHealth
+      summary: Liveness probe with active lock count
+      responses:
+        "200":
+          description: Service is up
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status, service, activeLocks]
+                properties:
+                  status: { type: string, enum: [up] }
+                  service: { type: string, enum: [order] }
+                  activeLocks: { type: integer, minimum: 0 }
+  /orders:
+    post:
+      operationId: createOrder
+      summary: Create an order for one SKU
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateOrder"
+      responses:
+        "201":
+          description: Order created
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [order]
+                properties:
+                  order:
+                    $ref: "#/components/schemas/Order"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "423":
+          description: The SKU lock is held by another order
+          headers:
+            Retry-After:
+              description: Seconds before the client should retry
+              schema: { type: integer, minimum: 1 }
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Error"
+                  - type: object
+                    properties:
+                      lockOwner: { type: string }
+                      expiresAt: { type: integer, format: int64 }
+    get:
+      operationId: listOrders
+      summary: List orders owned by the caller
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Orders owned by the caller
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [orders, count]
+                properties:
+                  orders:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/Order"
+                  count: { type: integer, minimum: 0 }
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+  /orders/{orderId}:
+    get:
+      operationId: getOrder
+      summary: Read one order
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: orderId
+          in: path
+          required: true
+          schema: { type: string, example: ord-0001 }
+      responses:
+        "200":
+          description: Order found
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [order]
+                properties:
+                  order:
+                    $ref: "#/components/schemas/Order"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          description: Order belongs to another user
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "404":
+          description: Order not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    CreateOrder:
+      type: object
+      required: [sku, qty]
+      additionalProperties: false
+      properties:
+        sku:
+          type: string
+          pattern: "^[A-Z0-9-]{3,32}$"
+          example: SKU-200
+        qty:
+          type: integer
+          minimum: 1
+          maximum: 99
+          example: 2
+    Order:
+      type: object
+      required: [id, sku, qty, status, owner, createdAt]
+      properties:
+        id: { type: string }
+        sku: { type: string }
+        qty: { type: integer }
+        status: { type: string, enum: [created] }
+        owner: { type: string }
+        createdAt: { type: string, format: date-time }
+    Error:
+      type: object
+      required: [error, message]
+      properties:
+        error: { type: string }
+        message: { type: string }
+  responses:
+    BadRequest:
+      description: Request payload is invalid
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+    Unauthorized:
+      description: Missing, malformed or expired credentials
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
