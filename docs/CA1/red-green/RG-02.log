@@ -1,0 +1,54 @@
+RED-GREEN EVIDENCE RG-02
+risk      : 授权：非持有者可以释放锁
+test      : rejects release by a non-owner
+method    : fault injection into src/lock.js, then restore the original file
+
+=== RED (mutated implementation) ===
+▶ B. 权限与所有权
+  ✖ rejects release by a non-owner (1.253ms)
+✖ B. 权限与所有权 (2.5537ms)
+ℹ tests 1
+ℹ suites 1
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 78.0505
+
+✖ failing tests:
+
+test at test\lock.test.js:56:3
+✖ rejects release by a non-owner (1.253ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///V:/1/test/lock.test.js:59:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at node:internal/test_runner/test:1903:71
+      at node:internal/per_context/primordials:504:82
+      at new Promise (<anonymous>)
+      at new SafePromise (node:internal/per_context/primordials:478:3)
+      at node:internal/per_context/primordials:504:9
+      at Array.map (<anonymous>) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+=== GREEN (original implementation restored) ===
+▶ B. 权限与所有权
+  ✔ rejects release by a non-owner (0.9948ms)
+✔ B. 权限与所有权 (2.1769ms)
+ℹ tests 1
+ℹ suites 1
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 82.2866
+
+RESULT: RED -> GREEN verified
