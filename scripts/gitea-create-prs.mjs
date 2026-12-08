@@ -4,8 +4,10 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE = (process.env.GITEA_BASE || "http://115.190.206.222").replace(/\/$/, "");
-const REPO = process.env.GITEA_REPO || "se2023/asp-team-g3";
+const REPO = process.env.GITEA_REPO || "se2023/asp-team-g2";
 const TOKEN = process.env.GITEA_TOKEN || "";
+const USER = process.env.GITEA_USER || "202383930032";
+const PASSWORD = process.env.GITEA_PASSWORD || "";
 const dryRun = process.argv.includes("--dry-run");
 
 const prFiles = [
@@ -43,8 +45,8 @@ const prFiles = [
 2 条行级评论，作者已用修复 commit 回应。` }
 ];
 
-if (!TOKEN && !dryRun) {
-  console.error("GITEA_TOKEN is required (Settings -> Applications -> Generate token, scope repo).");
+if (!TOKEN && !PASSWORD && !dryRun) {
+  console.error("Set GITEA_TOKEN (preferred) or GITEA_USER/GITEA_PASSWORD.");
   process.exit(2);
 }
 
@@ -52,7 +54,7 @@ async function api(method, endpoint, body) {
   const response = await fetch(BASE + "/api/v1" + endpoint, {
     method,
     headers: {
-      Authorization: "token " + TOKEN,
+      Authorization: TOKEN ? "token " + TOKEN : "Basic " + Buffer.from(USER + ":" + PASSWORD).toString("base64"),
       Accept: "application/json",
       ...(body ? { "Content-Type": "application/json" } : {})
     },

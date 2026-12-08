@@ -46,7 +46,7 @@ dist/<service>/manifest.json
 
 ## 提交仓库
 
-- 组仓库（手册中的具体地址）：`ssh://git@115.190.206.222:443/se2023/asp-team-g3.git`
+- 组仓库（手册中的具体地址）：`ssh://git@115.190.206.222:443/se2023/asp-team-g2.git`
 - 本地 remote `gitea` 已指向该地址；`origin` 目前是离线备份 `V:/1-remote.git`。
 - 推送到 Gitea 需要该账号的 SSH 公钥或访问令牌；本机没有账号密钥时只能用 HTTPS token 创建 PR。
 
