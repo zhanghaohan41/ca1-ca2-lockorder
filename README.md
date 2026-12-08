@@ -30,7 +30,7 @@ scripts/                    # build、deploy、rollback、CI runner
 Jenkinsfile                 # Checkout → Build → Test → Archive → Deploy
 docs/CA1/                   # 方法论、测试策略、回顾、覆盖率、截图
 docs/CA2/                   # 架构、CD 论证、截图
-ci/runs/                    # 三次流水线运行的 result.json 与日志
+ci/runs/                    # 流水线运行的 result.json 与日志
 dist/<service>/manifest.json
 ```
 
