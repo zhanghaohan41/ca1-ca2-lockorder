@@ -1,0 +1,4 @@
+$ git worktree add --detach --force V:\1\.ci-worktrees\build-104 c3abe4af
+
+HEAD is now at c3abe4a fix(lock): restore ttl lower-bound guard after red build
+Preparing worktree (detached HEAD c3abe4a)

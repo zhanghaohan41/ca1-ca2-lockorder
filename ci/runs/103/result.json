@@ -1,0 +1,46 @@
+{
+  "jobName": "lockorder-ca2",
+  "build": "103",
+  "branch": "main",
+  "ref": "5e01766b",
+  "commit": "5e01766b7aac69e1993100f986db8f8915f3b184",
+  "shortCommit": "5e01766",
+  "commitSubject": "refactor(lock): drop redundant ttl lower-bound guard",
+  "status": "FAILURE",
+  "startedAt": "2026-12-08T09:05:57.122Z",
+  "finishedAt": "2026-12-08T09:05:58.898Z",
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS",
+      "durationMs": 72,
+      "log": "logs/01-checkout.log"
+    },
+    {
+      "name": "Build",
+      "status": "SUCCESS",
+      "durationMs": 174,
+      "log": "logs/02-build.log"
+    },
+    {
+      "name": "Test",
+      "status": "FAILED",
+      "durationMs": 1407,
+      "log": "logs/03-test.log"
+    },
+    {
+      "name": "Archive",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    },
+    {
+      "name": "Deploy",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    }
+  ],
+  "artifacts": [],
+  "health": null
+}

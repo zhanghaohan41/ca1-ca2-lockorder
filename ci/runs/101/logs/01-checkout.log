@@ -1,0 +1,4 @@
+$ git worktree add --detach --force V:\1\.ci-worktrees\build-101 2c3d1bfa
+
+HEAD is now at 2c3d1bf Merge develop: release 1.0.0
+Preparing worktree (detached HEAD 2c3d1bf)

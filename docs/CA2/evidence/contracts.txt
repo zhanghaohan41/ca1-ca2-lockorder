@@ -1,0 +1,30 @@
+$ ls -la contracts/
+total 14
+-rw-r--r-- 1 team team   3318 2026-12-08 09:05 auth.yaml
+-rw-r--r-- 1 team team   5371 2026-12-08 09:05 gateway.yaml
+-rw-r--r-- 1 team team   5003 2026-12-08 09:05 order.yaml
+
+$ head -6 contracts/auth.yaml
+openapi: 3.0.3
+info:
+  title: Auth Service API
+  version: 1.0.0
+  description: Issues and verifies HMAC bearer tokens for the order platform.
+servers:
+
+$ head -6 contracts/gateway.yaml
+openapi: 3.0.3
+info:
+  title: Gateway API
+  version: 1.0.0
+  description: Single public entry point; proxies auth/order and aggregates health.
+servers:
+
+$ head -6 contracts/order.yaml
+openapi: 3.0.3
+info:
+  title: Order Service API
+  version: 1.0.0
+  description: Creates orders while holding a per-SKU TTL lock; returns 423 on contention.
+servers:
+

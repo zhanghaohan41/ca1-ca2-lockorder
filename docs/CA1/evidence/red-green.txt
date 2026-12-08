@@ -1,0 +1,54 @@
+RED-GREEN EVIDENCE RG-01
+risk      : 输入边界：TTL 下界被绕过
+test      : rejects non-integer and out-of-range TTL values
+method    : fault injection into src/lock.js, then restore the original file
+
+=== RED (mutated implementation) ===
+▶ A. 输入校验与边界
+  ✖ rejects non-integer and out-of-range TTL values (1.9349ms)
+✖ A. 输入校验与边界 (3.0265ms)
+ℹ tests 1
+ℹ suites 1
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 79.3721
+
+✖ failing tests:
+
+test at test\lock.test.js:35:3
+✖ rejects non-integer and out-of-range TTL values (1.9349ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception: ttl 0 should be rejected
+      at TestContext.<anonymous> (file:///V:/1/test/lock.test.js:38:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at node:internal/test_runner/test:1903:71
+      at node:internal/per_context/primordials:504:82
+      at new Promise (<anonymous>)
+      at new SafePromise (node:internal/per_context/primordials:478:3)
+      at node:internal/per_context/primordials:504:9
+      at Array.map (<anonymous>) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+=== GREEN (original implementation restored) ===
+▶ A. 输入校验与边界
+  ✔ rejects non-integer and out-of-range TTL values (1.1734ms)
+✔ A. 输入校验与边界 (2.1554ms)
+ℹ tests 1
+ℹ suites 1
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 77.242
+
+RESULT: RED -> GREEN verified

@@ -1,0 +1,9 @@
+BUILD 103  main  5e01766  FAILURE
+
+Checkout  SUCCESS       72ms
+Build     SUCCESS       174ms
+Test      FAILED        1407ms
+Archive   NOT_EXECUTED  0ms
+Deploy    NOT_EXECUTED  0ms
+
+artifacts: 0

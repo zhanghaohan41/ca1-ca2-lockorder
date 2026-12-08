@@ -1,0 +1,54 @@
+$ npm test
+
+▶ 接口四类路径
+  ✔ 200: login, create an order and read it back through the gateway (41.8576ms)
+  ✔ 400: invalid credentials payload and invalid order payload (19.688ms)
+  ✔ 401: missing, malformed and expired tokens are rejected (6.1072ms)
+  ✔ 423: a SKU that is already locked returns Retry-After (5.185ms)
+  ✔ health endpoint reports both upstream services as up (3.7736ms)
+✔ 接口四类路径 (86.7501ms)
+▶ E2E 三条用户旅程
+  ✔ 旅程 1：登录 → 下单 → 查询订单 (68.2353ms)
+  ✔ 旅程 2：未登录被拒 → 登录 → 参数错误被拒 → 修正后成功 (26.5214ms)
+  ✔ 旅程 3：并发抢购 → 一方 423 → 稍后重试成功 (601.4637ms)
+✔ E2E 三条用户旅程 (697.5038ms)
+▶ A. 输入校验与边界
+  ✔ rejects non-string and blank keys (1.1622ms)
+  ✔ rejects blank owners (0.1873ms)
+  ✔ rejects non-integer and out-of-range TTL values (0.255ms)
+  ✔ normalizes surrounding whitespace in key and owner (0.2168ms)
+✔ A. 输入校验与边界 (2.9749ms)
+▶ B. 权限与所有权
+  ✔ rejects release by a non-owner (0.2797ms)
+  ✔ rejects renew by a non-owner (0.2433ms)
+✔ B. 权限与所有权 (0.7143ms)
+▶ C. 并发与互斥
+  ✔ rejects a second acquire while the lease is active (0.2774ms)
+  ✔ allows different keys to be held concurrently (0.1805ms)
+  ✔ allows the key to be acquired again after release (0.1751ms)
+✔ C. 并发与互斥 (0.8933ms)
+▶ D. 时间与过期
+  ✔ allows re-acquire after the previous lease expired (1.4222ms)
+  ✔ reports unlocked and no owner after expiry (0.2287ms)
+  ✔ renew extends the lease expiry (0.1123ms)
+  ✔ renew of an unknown key fails with NOT_FOUND (0.2514ms)
+  ✔ renew of an expired key fails with EXPIRED and purges it (0.1653ms)
+✔ D. 时间与过期 (2.5564ms)
+▶ E. 状态机与幂等
+  ✔ release is idempotent and returns false the second time (0.1208ms)
+  ✔ release of an unknown key returns false (0.0681ms)
+  ✔ release of an expired lease returns false and purges it (0.0781ms)
+  ✔ purgeExpired removes only expired entries (0.1239ms)
+✔ E. 状态机与幂等 (0.5429ms)
+▶ F. 故障与恢复
+  ✔ snapshot and restore preserve active leases (0.219ms)
+  ✔ restore rejects malformed snapshots without clearing current state (0.2241ms)
+✔ F. 故障与恢复 (0.5468ms)
+ℹ tests 28
+ℹ suites 8
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 882.0028

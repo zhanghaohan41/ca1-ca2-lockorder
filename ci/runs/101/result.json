@@ -1,0 +1,144 @@
+{
+  "jobName": "lockorder-ca2",
+  "build": "101",
+  "branch": "main",
+  "ref": "2c3d1bfa",
+  "commit": "2c3d1bfaa281ef6a2dbb91d90ca82eb2325ce9c5",
+  "shortCommit": "2c3d1bf",
+  "commitSubject": "Merge develop: release 1.0.0",
+  "status": "SUCCESS",
+  "startedAt": "2026-12-08T09:05:44.774Z",
+  "finishedAt": "2026-12-08T09:05:48.313Z",
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS",
+      "durationMs": 76,
+      "log": "logs/01-checkout.log"
+    },
+    {
+      "name": "Build",
+      "status": "SUCCESS",
+      "durationMs": 185,
+      "log": "logs/02-build.log"
+    },
+    {
+      "name": "Test",
+      "status": "SUCCESS",
+      "durationMs": 1457,
+      "log": "logs/03-test.log"
+    },
+    {
+      "name": "Archive",
+      "status": "SUCCESS",
+      "durationMs": 218,
+      "log": "logs/04-archive.log"
+    },
+    {
+      "name": "Deploy",
+      "status": "SUCCESS",
+      "durationMs": 1351,
+      "log": "logs/05-deploy.log"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "coverage/base.css",
+      "bytes": 5394,
+      "sha256": "3f876e51f0a46864ffa7665b4b7a1f5fb5f6f37fb6a28f014e2b12d82962c852",
+      "path": "artifacts/coverage/base.css"
+    },
+    {
+      "name": "coverage/block-navigation.js",
+      "bytes": 2655,
+      "sha256": "cd8db34b1fbeb973354a93f8b4133c7c7eab34cdda9429a0434be91384783b7e",
+      "path": "artifacts/coverage/block-navigation.js"
+    },
+    {
+      "name": "coverage/coverage-summary.json",
+      "bytes": 613,
+      "sha256": "082e774a1c4e138e722adad00d6df3dce14e72265e25ddad5246e336d2187400",
+      "path": "artifacts/coverage/coverage-summary.json"
+    },
+    {
+      "name": "coverage/favicon.png",
+      "bytes": 445,
+      "sha256": "5b0cfd52dc0bfbe544f4e1a9c77aa46b8629b0e0aad6c54f95eef457b86c2a89",
+      "path": "artifacts/coverage/favicon.png"
+    },
+    {
+      "name": "coverage/index.html",
+      "bytes": 4376,
+      "sha256": "580de2bdae3005ebded14b4e59bdbd669bb0bbe8db0c07d33f7cbb848ceff5d1",
+      "path": "artifacts/coverage/index.html"
+    },
+    {
+      "name": "coverage/lock.js.html",
+      "bytes": 29053,
+      "sha256": "29ea8e2e2f1c890786363a32bb028737764ee7e9ae5b83f4c9e43037f3d4f7a4",
+      "path": "artifacts/coverage/lock.js.html"
+    },
+    {
+      "name": "coverage/prettify.css",
+      "bytes": 676,
+      "sha256": "ea3fe433f9450698ca8a230271688e7aeec12f99c8a7ef6c94379abb38f27823",
+      "path": "artifacts/coverage/prettify.css"
+    },
+    {
+      "name": "coverage/prettify.js",
+      "bytes": 17590,
+      "sha256": "fa1b1e1b906ddcfa08b46f161c0f924f506e1a31b4f3e09b8caaa2463ef52c18",
+      "path": "artifacts/coverage/prettify.js"
+    },
+    {
+      "name": "coverage/sort-arrow-sprite.png",
+      "bytes": 138,
+      "sha256": "42c895355f9838ede83fdfdca90127d8471aefed5ecf5342374f65ec7c3f10ab",
+      "path": "artifacts/coverage/sort-arrow-sprite.png"
+    },
+    {
+      "name": "coverage/sorter.js",
+      "bytes": 6731,
+      "sha256": "f8cc5d157379d844fd695ad567b6c29b3c1f0812964ddf6f95c26327e434bab5",
+      "path": "artifacts/coverage/sorter.js"
+    },
+    {
+      "name": "junit.xml",
+      "bytes": 6612,
+      "sha256": "af416c59aabc9b30a92c116e9dc1a539e9e5f659d2f5b83b863502b670645808",
+      "path": "artifacts/junit.xml"
+    },
+    {
+      "name": "manifest-auth.json",
+      "bytes": 1070,
+      "sha256": "3aaf7e05b3456d249ac5b8c0e522c573ff30c5b54d9556a0394e355fdac1a5ea",
+      "path": "artifacts/manifest-auth.json"
+    },
+    {
+      "name": "manifest-gateway.json",
+      "bytes": 935,
+      "sha256": "8118dbb3ce04cb9b504e3a3313872547154cfa22a5a89d4e4cd298c85b4ba3ee",
+      "path": "artifacts/manifest-gateway.json"
+    },
+    {
+      "name": "manifest-order.json",
+      "bytes": 1220,
+      "sha256": "3892276cabd053033a1ee5cdc86521ab14089fa3f4a3be8a1fcc666aa725b39c",
+      "path": "artifacts/manifest-order.json"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "service": "gateway",
+    "version": "1.0.0+2c3d1bfa",
+    "services": {
+      "auth": "up",
+      "order": "up"
+    },
+    "upstream": {
+      "auth": 200,
+      "order": 200
+    },
+    "checkedAt": "2026-12-08T09:05:48.302Z"
+  }
+}

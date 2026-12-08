@@ -1,0 +1,46 @@
+{
+  "jobName": "lockorder-ca2",
+  "build": "102",
+  "branch": "develop",
+  "ref": "develop",
+  "commit": "3f270617fbb57bcfe2027a9a8c3a5b3a94b1e0e7",
+  "shortCommit": "3f27061",
+  "commitSubject": "docs: add README with team split, branch policy and deliverable index",
+  "status": "SUCCESS",
+  "startedAt": "2026-12-08T09:05:53.947Z",
+  "finishedAt": "2026-12-08T09:05:54.272Z",
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS",
+      "durationMs": 78,
+      "log": "logs/01-checkout.log"
+    },
+    {
+      "name": "Build",
+      "status": "SUCCESS",
+      "durationMs": 154,
+      "log": "logs/02-build.log"
+    },
+    {
+      "name": "Test",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    },
+    {
+      "name": "Archive",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    },
+    {
+      "name": "Deploy",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    }
+  ],
+  "artifacts": [],
+  "health": null
+}

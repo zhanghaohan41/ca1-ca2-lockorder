@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "gateway",
+  "displayName": "Gateway Service",
+  "packageVersion": "1.0.0",
+  "version": "1.0.0+c3abe4af",
+  "commit": "c3abe4af7294f0ad0a6745c4dc41731f3949264a",
+  "commitShort": "c3abe4af",
+  "branch": "main",
+  "buildNumber": "104",
+  "builtAt": "2026-12-08T09:06:03.125Z",
+  "entry": "services/gateway/src/server.js",
+  "port": 4100,
+  "contentHash": "9aa8494a9a1e760206e290b0986ffe924c23002675e58abdfa5cce70cfb74e30",
+  "files": [
+    {
+      "path": "package.json",
+      "bytes": 204,
+      "sha256": "2444c2ffbe8f5ef3ec096dcea5da5dbd92376f8d88f90b4fad7bf993d68de846"
+    },
+    {
+      "path": "services/gateway/src/server.js",
+      "bytes": 3921,
+      "sha256": "6d10646a30800bac503c17e898438ab0aae64a70fa45a8187e462d558215a66a"
+    },
+    {
+      "path": "src/http.js",
+      "bytes": 1136,
+      "sha256": "58869a2a1d5c2b0c8472c1c60bc52a1f782534c5560ed70ebe80c3938268a555"
+    }
+  ]
+}

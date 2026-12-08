@@ -1,0 +1,144 @@
+{
+  "jobName": "lockorder-ca2",
+  "build": "104",
+  "branch": "main",
+  "ref": "c3abe4af",
+  "commit": "c3abe4af7294f0ad0a6745c4dc41731f3949264a",
+  "shortCommit": "c3abe4a",
+  "commitSubject": "fix(lock): restore ttl lower-bound guard after red build",
+  "status": "SUCCESS",
+  "startedAt": "2026-12-08T09:06:02.858Z",
+  "finishedAt": "2026-12-08T09:06:06.174Z",
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS",
+      "durationMs": 76,
+      "log": "logs/01-checkout.log"
+    },
+    {
+      "name": "Build",
+      "status": "SUCCESS",
+      "durationMs": 167,
+      "log": "logs/02-build.log"
+    },
+    {
+      "name": "Test",
+      "status": "SUCCESS",
+      "durationMs": 1404,
+      "log": "logs/03-test.log"
+    },
+    {
+      "name": "Archive",
+      "status": "SUCCESS",
+      "durationMs": 185,
+      "log": "logs/04-archive.log"
+    },
+    {
+      "name": "Deploy",
+      "status": "SUCCESS",
+      "durationMs": 1234,
+      "log": "logs/05-deploy.log"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "coverage/base.css",
+      "bytes": 5394,
+      "sha256": "3f876e51f0a46864ffa7665b4b7a1f5fb5f6f37fb6a28f014e2b12d82962c852",
+      "path": "artifacts/coverage/base.css"
+    },
+    {
+      "name": "coverage/block-navigation.js",
+      "bytes": 2655,
+      "sha256": "cd8db34b1fbeb973354a93f8b4133c7c7eab34cdda9429a0434be91384783b7e",
+      "path": "artifacts/coverage/block-navigation.js"
+    },
+    {
+      "name": "coverage/coverage-summary.json",
+      "bytes": 613,
+      "sha256": "f55c5436d6c8eca5ce2ceeb82ec9f20278c3bd5c3d7629982894763a6777c688",
+      "path": "artifacts/coverage/coverage-summary.json"
+    },
+    {
+      "name": "coverage/favicon.png",
+      "bytes": 445,
+      "sha256": "5b0cfd52dc0bfbe544f4e1a9c77aa46b8629b0e0aad6c54f95eef457b86c2a89",
+      "path": "artifacts/coverage/favicon.png"
+    },
+    {
+      "name": "coverage/index.html",
+      "bytes": 4376,
+      "sha256": "a3dce6cfd5d80de22da1e5809e48740b3b2eefc4745f10847f94d7928ecbeb33",
+      "path": "artifacts/coverage/index.html"
+    },
+    {
+      "name": "coverage/lock.js.html",
+      "bytes": 29053,
+      "sha256": "f67841246f95bf9324dd5f510f6cd7f4fced5de9e3fd13258bb67eb4e1edd62f",
+      "path": "artifacts/coverage/lock.js.html"
+    },
+    {
+      "name": "coverage/prettify.css",
+      "bytes": 676,
+      "sha256": "ea3fe433f9450698ca8a230271688e7aeec12f99c8a7ef6c94379abb38f27823",
+      "path": "artifacts/coverage/prettify.css"
+    },
+    {
+      "name": "coverage/prettify.js",
+      "bytes": 17590,
+      "sha256": "fa1b1e1b906ddcfa08b46f161c0f924f506e1a31b4f3e09b8caaa2463ef52c18",
+      "path": "artifacts/coverage/prettify.js"
+    },
+    {
+      "name": "coverage/sort-arrow-sprite.png",
+      "bytes": 138,
+      "sha256": "42c895355f9838ede83fdfdca90127d8471aefed5ecf5342374f65ec7c3f10ab",
+      "path": "artifacts/coverage/sort-arrow-sprite.png"
+    },
+    {
+      "name": "coverage/sorter.js",
+      "bytes": 6731,
+      "sha256": "f8cc5d157379d844fd695ad567b6c29b3c1f0812964ddf6f95c26327e434bab5",
+      "path": "artifacts/coverage/sorter.js"
+    },
+    {
+      "name": "junit.xml",
+      "bytes": 6612,
+      "sha256": "c6b93b977bafeb20e3b60110cee41de633a7eb4b6683379c120c7bde70f16997",
+      "path": "artifacts/junit.xml"
+    },
+    {
+      "name": "manifest-auth.json",
+      "bytes": 1070,
+      "sha256": "48f44bd523f73da0f2e43bb8368e164d99b3e304a3d636d60ff0e7cd3766a797",
+      "path": "artifacts/manifest-auth.json"
+    },
+    {
+      "name": "manifest-gateway.json",
+      "bytes": 935,
+      "sha256": "df826727c51ebb904cc46aad9e3e272fbcc4f556316e8a19fc1a7c69a5416d7e",
+      "path": "artifacts/manifest-gateway.json"
+    },
+    {
+      "name": "manifest-order.json",
+      "bytes": 1220,
+      "sha256": "9254ee2b5b334072dc1b7c160ec356edc71c7a5a9a48003b6ca5b3ac8fc30daa",
+      "path": "artifacts/manifest-order.json"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "service": "gateway",
+    "version": "1.0.0+c3abe4af",
+    "services": {
+      "auth": "up",
+      "order": "up"
+    },
+    "upstream": {
+      "auth": 200,
+      "order": 200
+    },
+    "checkedAt": "2026-12-08T09:06:06.163Z"
+  }
+}

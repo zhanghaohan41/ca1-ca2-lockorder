@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testsuite name="接口四类路径" time="0.082255" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-08T09:06:03.890Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="200: login, create an order and read it back through the gateway" time="0.038844" classname="接口四类路径" file="V:\1\.ci-worktrees\build-104\test\api.test.js"/>
+		<testcase name="400: invalid credentials payload and invalid order payload" time="0.019437" classname="接口四类路径" file="V:\1\.ci-worktrees\build-104\test\api.test.js"/>
+		<testcase name="401: missing, malformed and expired tokens are rejected" time="0.006601" classname="接口四类路径" file="V:\1\.ci-worktrees\build-104\test\api.test.js"/>
+		<testcase name="423: a SKU that is already locked returns Retry-After" time="0.004485" classname="接口四类路径" file="V:\1\.ci-worktrees\build-104\test\api.test.js"/>
+		<testcase name="health endpoint reports both upstream services as up" time="0.003237" classname="接口四类路径" file="V:\1\.ci-worktrees\build-104\test\api.test.js"/>
+	</testsuite>
+	<testsuite name="E2E 三条用户旅程" time="0.685711" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-08T09:06:03.879Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="旅程 1：登录 → 下单 → 查询订单" time="0.059990" classname="E2E 三条用户旅程" file="V:\1\.ci-worktrees\build-104\test\e2e.test.js"/>
+		<testcase name="旅程 2：未登录被拒 → 登录 → 参数错误被拒 → 修正后成功" time="0.027869" classname="E2E 三条用户旅程" file="V:\1\.ci-worktrees\build-104\test\e2e.test.js"/>
+		<testcase name="旅程 3：并发抢购 → 一方 423 → 稍后重试成功" time="0.596441" classname="E2E 三条用户旅程" file="V:\1\.ci-worktrees\build-104\test\e2e.test.js"/>
+	</testsuite>
+	<testsuite name="A. 输入校验与边界" time="0.003563" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-08T09:06:04.577Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="rejects non-string and blank keys" time="0.001382" classname="A. 输入校验与边界" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="rejects blank owners" time="0.000187" classname="A. 输入校验与边界" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="rejects non-integer and out-of-range TTL values" time="0.000240" classname="A. 输入校验与边界" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="normalizes surrounding whitespace in key and owner" time="0.000230" classname="A. 输入校验与边界" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+	</testsuite>
+	<testsuite name="B. 权限与所有权" time="0.000693" disabled="0" errors="0" tests="2" failures="0" skipped="0" timestamp="2026-12-08T09:06:04.580Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="rejects release by a non-owner" time="0.000287" classname="B. 权限与所有权" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="rejects renew by a non-owner" time="0.000222" classname="B. 权限与所有权" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+	</testsuite>
+	<testsuite name="C. 并发与互斥" time="0.000963" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-08T09:06:04.580Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="rejects a second acquire while the lease is active" time="0.000274" classname="C. 并发与互斥" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="allows different keys to be held concurrently" time="0.000172" classname="C. 并发与互斥" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="allows the key to be acquired again after release" time="0.000243" classname="C. 并发与互斥" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+	</testsuite>
+	<testsuite name="D. 时间与过期" time="0.001920" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-08T09:06:04.580Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="allows re-acquire after the previous lease expired" time="0.001147" classname="D. 时间与过期" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="reports unlocked and no owner after expiry" time="0.000126" classname="D. 时间与过期" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="renew extends the lease expiry" time="0.000114" classname="D. 时间与过期" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="renew of an unknown key fails with NOT_FOUND" time="0.000145" classname="D. 时间与过期" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="renew of an expired key fails with EXPIRED and purges it" time="0.000137" classname="D. 时间与过期" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+	</testsuite>
+	<testsuite name="E. 状态机与幂等" time="0.000503" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-08T09:06:04.581Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="release is idempotent and returns false the second time" time="0.000109" classname="E. 状态机与幂等" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="release of an unknown key returns false" time="0.000068" classname="E. 状态机与幂等" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="release of an expired lease returns false and purges it" time="0.000073" classname="E. 状态机与幂等" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="purgeExpired removes only expired entries" time="0.000117" classname="E. 状态机与幂等" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+	</testsuite>
+	<testsuite name="F. 故障与恢复" time="0.000505" disabled="0" errors="0" tests="2" failures="0" skipped="0" timestamp="2026-12-08T09:06:04.581Z" hostname="DESKTOP-AAD72HE">
+		<testcase name="snapshot and restore preserve active leases" time="0.000206" classname="F. 故障与恢复" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+		<testcase name="restore rejects malformed snapshots without clearing current state" time="0.000214" classname="F. 故障与恢复" file="V:\1\.ci-worktrees\build-104\test\lock.test.js"/>
+	</testsuite>
+	<!-- tests 28 -->
+	<!-- suites 8 -->
+	<!-- pass 28 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 837.2798 -->
+</testsuites>

@@ -1,0 +1,8 @@
+{
+  "name": "@lockorder/auth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "services/auth/src/server.js",
+  "description": "Auth Service built by lockorder-platform"
+}

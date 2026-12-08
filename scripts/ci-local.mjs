@@ -166,6 +166,8 @@ async function main() {
 
     const canDeploy = options.branch === "main" && !failure && options.deploy;
     if (canDeploy) {
+      fs.rmSync(path.join(ROOT, "dist"), { recursive: true, force: true });
+      fs.cpSync(path.join(worktree, "dist"), path.join(ROOT, "dist"), { recursive: true });
       const deploy = run(
         process.execPath,
         ["scripts/deploy.mjs", "--all"],

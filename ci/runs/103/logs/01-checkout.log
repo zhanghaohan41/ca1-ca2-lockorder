@@ -1,0 +1,4 @@
+$ git worktree add --detach --force V:\1\.ci-worktrees\build-103 5e01766b
+
+HEAD is now at 5e01766 refactor(lock): drop redundant ttl lower-bound guard
+Preparing worktree (detached HEAD 5e01766)

@@ -1,0 +1,9 @@
+$ ls -la docs/CA1
+total 11
+drwxr-xr-x 1 team team      0 2026-12-08 09:07 coverage/
+drwxr-xr-x 1 team team      0 2026-12-08 09:07 evidence/
+-rw-r--r-- 1 team team   4168 2026-12-08 09:05 methodology.md
+drwxr-xr-x 1 team team      0 2026-12-08 09:05 red-green/
+drwxr-xr-x 1 team team      0 2026-12-08 09:06 reviews/
+-rw-r--r-- 1 team team   3658 2026-12-08 09:05 sprints.md
+-rw-r--r-- 1 team team   2971 2026-12-08 09:05 test-strategy.md
