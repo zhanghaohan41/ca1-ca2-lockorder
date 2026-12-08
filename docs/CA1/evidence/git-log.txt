@@ -1,5 +1,7 @@
 $ git log --oneline --graph --decorate --all
-* 2d4ad4b (HEAD -> main, origin/main) chore(build): refresh manifests after the solo documentation update
+* 30f72ee (HEAD -> main, origin/main) ci: add Gitea PR automation and document the group remote
+* 9283cb5 chore(evidence): refresh all screenshots and CI runs for the solo group
+* 2d4ad4b chore(build): refresh manifests after the solo documentation update
 * 646f036 docs: adapt team split, reviews and methodology to the solo group
 * 456ce5b docs: keep the README inventory in sync with the evidence folder
 * 9f46888 chore(build): refresh manifests for the current source commit
