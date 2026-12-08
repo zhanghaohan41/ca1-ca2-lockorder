@@ -44,6 +44,12 @@ dist/<service>/manifest.json
 
 课程要求 2–3 人组，本次实际为单人组。两个 PR 采用“自审 + 清单”的替代方式：作者先提交，再以评审视角逐行写评论，随后用修复 commit 回应；评论、修复 commit 和 diff 都保留在 `docs/CA1/reviews/`，不依赖口头说明。
 
+## 提交仓库
+
+- 组仓库（手册中的具体地址）：`ssh://git@115.190.206.222:443/se2023/asp-team-g3.git`
+- 本地 remote `gitea` 已指向该地址；`origin` 目前是离线备份 `V:/1-remote.git`。
+- 推送到 Gitea 需要该账号的 SSH 公钥或访问令牌；本机没有账号密钥时只能用 HTTPS token 创建 PR。
+
 ## 分支与流水线
 
 | 分支 | 用途 | 执行的阶段 |
