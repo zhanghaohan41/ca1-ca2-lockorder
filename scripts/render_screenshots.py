@@ -395,7 +395,7 @@ def red_green(out):
             lines.pop(0)
         if lines and lines[0].startswith("(original"):
             lines.pop(0)
-        return [l for l in lines if l.strip() and "implementation)" not in l][:18]
+        return [l for l in lines if l.strip() and "implementation" not in l][:18]
     W, H = 1600, 1200
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
