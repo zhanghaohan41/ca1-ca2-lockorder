@@ -36,13 +36,13 @@ dist/<service>/manifest.json
 
 ## 团队分工
 
+单人组：**张皓涵**（学号 202383930032），承担全部开发、测试、CI/CD 与文档工作。
+
 | 成员 | 角色 | 负责模块 | 主要分支 / 提交 |
 |---|---|---|---|
-| 陈明 | 组长、Git/CI | 仓库流程、构建、Jenkinsfile、部署与回滚 | `main`、`develop`；build/ci/deploy 提交 |
-| 李然 | 锁与订单 | `src/lock.js`、order 服务、锁的六类风险测试 | `feature/order-lock`；PR #1 作者 |
-| 王珂 | 认证与网关 | auth、gateway、token、接口与 E2E 测试 | `feature/token-auth`；PR #2 作者 |
+| 张皓涵 | 组长 / 开发 / 测试 / CI | 锁、order/auth/gateway、测试、Jenkinsfile、部署与回滚、文档 | `main`、`develop`、`feature/order-lock`、`feature/token-auth` |
 
-评审采用交叉评审：李然的 PR 由陈明做行级评论，王珂的 PR 由李然做行级评论；评论后均有作者提交的修复 commit，记录在 `docs/CA1/reviews/`。
+课程要求 2–3 人组，本次实际为单人组。两个 PR 采用“自审 + 清单”的替代方式：作者先提交，再以评审视角逐行写评论，随后用修复 commit 回应；评论、修复 commit 和 diff 都保留在 `docs/CA1/reviews/`，不依赖口头说明。
 
 ## 分支与流水线
 

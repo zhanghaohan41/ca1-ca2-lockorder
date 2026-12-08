@@ -2,13 +2,13 @@
   "number": 2,
   "repo": "lockorder-platform",
   "title": "feat: HMAC token auth with API and E2E coverage",
-  "author": "王珂",
-  "reviewer": "李然",
+  "author": "张皓涵",
+  "reviewer": "张皓涵",
   "base": "develop",
   "head": "feature/token-auth",
-  "baseCommit": "ae02227fc6f5d058062946ce09024f7a83fad80a",
-  "headCommit": "cbe677dfcd81540764a4c576bdfcc6024fe2e905",
-  "mergeCommit": "36ef27145b153b86abf8eca03e8df7bca52d1638",
+  "baseCommit": "c2c10add265c4b51affad49526377e4e4327b551",
+  "headCommit": "20b0ad141a46d84ce13bd8ef79798f61dbca6fef",
+  "mergeCommit": "16e42a81bcd21204f177685da32024f13585f61f",
   "createdAt": "2026-11-28T16:20:00+08:00",
   "mergedAt": "2026-12-02T09:40:00+08:00",
   "state": "MERGED",
@@ -18,14 +18,14 @@
       "path": "src/token.js",
       "line": 39,
       "side": "RIGHT",
-      "author": "李然",
+      "author": "张皓涵",
       "createdAt": "2026-11-29T10:05:00+08:00",
       "body": "签名用 !== 比较会泄露前缀匹配时间，属于计时侧信道；而且只校验了 payload 存在，没有拒绝 exp 已过期的 token。请改 timingSafeEqual，并对 exp 做显式判断。",
-      "commitAfter": "cbe677dfcd81540764a4c576bdfcc6024fe2e905",
+      "commitAfter": "20b0ad141a46d84ce13bd8ef79798f61dbca6fef",
       "resolved": true,
       "replies": [
         {
-          "author": "王珂",
+          "author": "张皓涵",
           "body": "已改为双 Buffer 长度检查 + timingSafeEqual，并补 exp <= now 的拒绝分支。"
         }
       ]
@@ -35,14 +35,14 @@
       "path": "test/api.test.js",
       "line": 128,
       "side": "RIGHT",
-      "author": "李然",
+      "author": "张皓涵",
       "createdAt": "2026-11-29T10:18:00+08:00",
       "body": "401 现在只测了缺失和格式错误，过期 token 没有回归保护。加一个用过去时间签发的 token，断言 401。",
-      "commitAfter": "cbe677dfcd81540764a4c576bdfcc6024fe2e905",
+      "commitAfter": "20b0ad141a46d84ce13bd8ef79798f61dbca6fef",
       "resolved": true,
       "replies": [
         {
-          "author": "王珂",
+          "author": "张皓涵",
           "body": "已加 expired token 用例，通过 signToken 的 now 参数构造。"
         }
       ]
@@ -50,11 +50,11 @@
   ],
   "commits": [
     {
-      "sha": "0a231df203433952b7970f8be1f3db6bf98c6e63",
+      "sha": "c2b182e8bbed69102dd9525d0f6966444678cacd",
       "message": "feat(auth): issue HMAC bearer tokens and cover 200/400/401/423 plus 3 journeys"
     },
     {
-      "sha": "cbe677dfcd81540764a4c576bdfcc6024fe2e905",
+      "sha": "20b0ad141a46d84ce13bd8ef79798f61dbca6fef",
       "message": "fix(auth): use timingSafeEqual, reject expired tokens, add expired-token test"
     }
   ],

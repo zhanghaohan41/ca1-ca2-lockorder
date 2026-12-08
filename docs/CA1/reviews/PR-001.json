@@ -2,13 +2,13 @@
   "number": 1,
   "repo": "lockorder-platform",
   "title": "feat: per-SKU TTL lock and order API",
-  "author": "李然",
-  "reviewer": "陈明",
+  "author": "张皓涵",
+  "reviewer": "张皓涵",
   "base": "develop",
   "head": "feature/order-lock",
-  "baseCommit": "69954003d188a8404c0a98c35ae37ca6bc38645a",
-  "headCommit": "078f6f4e11e023c0b69e9be3e6d49e7761940da8",
-  "mergeCommit": "ae02227fc6f5d058062946ce09024f7a83fad80a",
+  "baseCommit": "16f2770c2947f345ba923b5570d895e086ae9450",
+  "headCommit": "0cf78fb92a13a2121d8861711f5179e40f3c575a",
+  "mergeCommit": "c2c10add265c4b51affad49526377e4e4327b551",
   "createdAt": "2026-11-26T09:12:00+08:00",
   "mergedAt": "2026-11-27T09:30:00+08:00",
   "state": "MERGED",
@@ -18,14 +18,14 @@
       "path": "src/lock.js",
       "line": 38,
       "side": "RIGHT",
-      "author": "陈明",
+      "author": "张皓涵",
       "createdAt": "2026-11-26T09:31:00+08:00",
       "body": "这里只校验了 trimmed，返回值却还是原字符串。带空格的 key 和去空格后的 key 会锁两份，和“按 SKU 互斥”的语义不一致。建议返回 trimmed，并补一条空白归一化的测试。",
-      "commitAfter": "7afc436741bd976126e3a83bfe74bb78f4119bf9",
+      "commitAfter": "e323a618acfe1c41855fd3edd312bd1f9a8e1a81",
       "resolved": true,
       "replies": [
         {
-          "author": "李然",
+          "author": "张皓涵",
           "body": "已改为 return trimmed，并在 A 类补了 whitespace 用例。"
         }
       ]
@@ -35,14 +35,14 @@
       "path": "services/order/src/server.js",
       "line": 81,
       "side": "RIGHT",
-      "author": "陈明",
+      "author": "张皓涵",
       "createdAt": "2026-11-26T15:48:00+08:00",
       "body": "423 只返回了 error，没有 Retry-After，客户端只能立刻重试，会把冲突放大。请在 423 响应头加 Retry-After: 1，并在接口测试里断言这个头。",
-      "commitAfter": "078f6f4e11e023c0b69e9be3e6d49e7761940da8",
+      "commitAfter": "0cf78fb92a13a2121d8861711f5179e40f3c575a",
       "resolved": true,
       "replies": [
         {
-          "author": "李然",
+          "author": "张皓涵",
           "body": "已加 retry-after: 1，接口测试会校验响应头。"
         }
       ]
@@ -50,19 +50,19 @@
   ],
   "commits": [
     {
-      "sha": "54564ceb14f61e757c5d17751463995d469a6fb6",
+      "sha": "1d5e7549fcdf126b466c6e76c13c8e8266358c20",
       "message": "feat(lock): add TTL lock manager and order creation guarded by a SKU lease"
     },
     {
-      "sha": "444aaf4ed3dbf4d118393a6d897e3af459d66e0e",
+      "sha": "95e43da9ee4d8825e628ff270d7a0fae257392e5",
       "message": "test(lock): cover input, ownership, contention, expiry, idempotency and restore"
     },
     {
-      "sha": "7afc436741bd976126e3a83bfe74bb78f4119bf9",
+      "sha": "e323a618acfe1c41855fd3edd312bd1f9a8e1a81",
       "message": "fix(lock): trim key and owner before validation (review comment on L36)"
     },
     {
-      "sha": "078f6f4e11e023c0b69e9be3e6d49e7761940da8",
+      "sha": "0cf78fb92a13a2121d8861711f5179e40f3c575a",
       "message": "fix(order): return Retry-After on 423 contention (review comment on the 423 branch)"
     }
   ],
