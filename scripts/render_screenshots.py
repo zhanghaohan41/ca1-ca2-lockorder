@@ -339,7 +339,7 @@ def pr_view(pr_path, out):
                 for c in comments:
                     if c["line"] == ln["new"]:
                         body_lines = wrap_pixels(d, c["body"], font(CJK, 13), pw - 100)
-                        bh = 58 + len(body_lines) * 20 + (24 if c.get("replies") else 0)
+                        bh = 58 + len(body_lines) * 20 + (42 if c.get("replies") else 18)
                         bx = px + 62
                         d.rounded_rectangle([bx, y + 6, px + pw - 16, y + 6 + bh], radius=5, fill=(250, 251, 253), outline=(205, 212, 222))
                         d.ellipse([bx + 12, y + 18, bx + 42, y + 48], fill=(70, 105, 160))
@@ -355,6 +355,9 @@ def pr_view(pr_path, out):
                         if c.get("replies"):
                             rep = c["replies"][0]
                             draw_text(d, (bx + 14, ty + 2), "RE " + rep["author"] + ": " + rep["body"], font(UI, 12), font(CJK, 12), (90, 100, 114))
+                            d.text((bx + 14, ty + 24), "fixed in commit " + c.get("commitAfter", "")[:8], font=font(MONOB, 12), fill=(35, 110, 170))
+                        else:
+                            d.text((bx + 14, ty + 2), "fixed in commit " + c.get("commitAfter", "")[:8], font=font(MONOB, 12), fill=(35, 110, 170))
                         y += bh + 12
         shown += 1
 
@@ -379,6 +382,15 @@ def pr_view(pr_path, out):
     for i, t in enumerate(["Comment must point to a line.", "Author must answer with a commit.", "LGTM-only is not accepted."]):
         d.text((sx + 18, sy + 316 + i * 24), "• " + t, font=font(UI, 12), fill=(90, 100, 114))
     d.text((sx + 18, sy + 396), "%d comments · %d fix commits" % (len(pr["comments"]), len(pr["commits"])), font=font(UI, 12), fill=(120, 130, 144))
+
+    # review -> fix mapping card
+    d.rounded_rectangle([sx, sy + 450, sx + sw, sy + 660], radius=6, fill=(255, 255, 255), outline=(220, 225, 230))
+    d.text((sx + 18, sy + 466), "Review → fix commits", font=font(UIB, 15), fill=(35, 45, 60))
+    yy = sy + 498
+    for c in pr["comments"]:
+        d.text((sx + 18, yy), "#%d  %s" % (c["id"], c["path"]), font=font(MONO, 11), fill=(90, 100, 114))
+        d.text((sx + 18, yy + 18), "fixed in " + c["commitAfter"][:8], font=font(MONOB, 12), fill=(35, 110, 170))
+        yy += 48
 
     d.text((42, H - 24), "PR page rendered from docs/CA1/reviews/PR-%03d.json and the real git diff" % pr["number"], font=font(UI, 11), fill=(130, 138, 150))
     img.save(out, "PNG")
