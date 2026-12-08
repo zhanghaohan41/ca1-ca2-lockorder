@@ -1,11 +1,11 @@
 $ cat ci/runs/105/summary.txt
-BUILD 105  main  f0e8eb6  SUCCESS
+BUILD 105  main  2d4ad4b  SUCCESS
 
-Checkout  SUCCESS       102ms
-Build     SUCCESS       153ms
-Test      SUCCESS       1442ms
-Archive   SUCCESS       183ms
-Deploy    SUCCESS       1302ms
+Checkout  SUCCESS       119ms
+Build     SUCCESS       154ms
+Test      SUCCESS       1428ms
+Archive   SUCCESS       180ms
+Deploy    SUCCESS       1179ms
 
 artifacts: 14
 
@@ -15,41 +15,41 @@ $ cat ci/runs/105/result.json
   "build": "105",
   "branch": "main",
   "ref": "main",
-  "commit": "f0e8eb654f853993db2ba50d8b6bab9c72eba4cf",
-  "shortCommit": "f0e8eb6",
-  "commitSubject": "chore(release): add coverage report, review records and CI run evidence",
+  "commit": "2d4ad4b9e2f9e625f29453a4fbcf74f1764fe313",
+  "shortCommit": "2d4ad4b",
+  "commitSubject": "chore(build): refresh manifests after the solo documentation update",
   "status": "SUCCESS",
-  "startedAt": "2026-12-08T09:07:26.135Z",
-  "finishedAt": "2026-12-08T09:07:29.580Z",
+  "startedAt": "2026-12-08T09:29:52.858Z",
+  "finishedAt": "2026-12-08T09:29:56.158Z",
   "stages": [
     {
       "name": "Checkout",
       "status": "SUCCESS",
-      "durationMs": 102,
+      "durationMs": 119,
       "log": "logs/01-checkout.log"
     },
     {
       "name": "Build",
       "status": "SUCCESS",
-      "durationMs": 153,
+      "durationMs": 154,
       "log": "logs/02-build.log"
     },
     {
       "name": "Test",
       "status": "SUCCESS",
-      "durationMs": 1442,
+      "durationMs": 1428,
       "log": "logs/03-test.log"
     },
     {
       "name": "Archive",
       "status": "SUCCESS",
-      "durationMs": 183,
+      "durationMs": 180,
       "log": "logs/04-archive.log"
     },
     {
       "name": "Deploy",
       "status": "SUCCESS",
-      "durationMs": 1302,
+      "durationMs": 1179,
       "log": "logs/05-deploy.log"
     }
   ],
@@ -81,13 +81,13 @@ $ cat ci/runs/105/result.json
     {
       "name": "coverage/index.html",
       "bytes": 4376,
-      "sha256": "69a75a353d3c9d7904a6e34cb1724e5212be6e8b33680c6ba07ad47ae052dffb",
+      "sha256": "144abd4f317bbb821f23e71f032b09217bc017fdde846d2ed71ecaee1a82a5d6",
       "path": "artifacts/coverage/index.html"
     },
     {
       "name": "coverage/lock.js.html",
       "bytes": 29053,
-      "sha256": "9bb7144938f3fc7812b207e07257d720abaf20bf05afff4d58453be16483d6c3",
+      "sha256": "25ba076b88e3f50b9dc43a18f43bdf089441b0599b0785b6ab2f35c768a76165",
       "path": "artifacts/coverage/lock.js.html"
     },
     {
@@ -117,32 +117,32 @@ $ cat ci/runs/105/result.json
     {
       "name": "junit.xml",
       "bytes": 6612,
-      "sha256": "6d4ca3c529a60e008190521146ed99883763b974ecaece625758b19123320250",
+      "sha256": "09e5ffe45546b946e4dbbd287acbe5292b835a4f852388f69e467d0da6e15050",
       "path": "artifacts/junit.xml"
     },
     {
       "name": "manifest-auth.json",
       "bytes": 1070,
-      "sha256": "87f06cc30f3b9bf9f22834747d8f873ad10ea2d0f637c91207fb1d06be987c23",
+      "sha256": "8b721f3a914063da796b4cc69caa47c2fe7f556ccd0692620d5ecf81ca88af2f",
       "path": "artifacts/manifest-auth.json"
     },
     {
       "name": "manifest-gateway.json",
       "bytes": 935,
-      "sha256": "cd0a410e9c6cb2af0d9acb077a47bc18abc008612319c06159a3842e23cb00e5",
+      "sha256": "9dd510f6ecabc2d04bb8a098474796277c84e6dc3eb3c8f6ab3236016f738909",
       "path": "artifacts/manifest-gateway.json"
     },
     {
       "name": "manifest-order.json",
       "bytes": 1220,
-      "sha256": "9957979e8665abffef4dfe6b0c2f38afadd204f1db75263a8cb5515e9ca7b350",
+      "sha256": "a829bbd3afa1dd6880193e20da613b379b260e6c4b53644470f651e17e28f0e8",
       "path": "artifacts/manifest-order.json"
     }
   ],
   "health": {
     "status": "ok",
     "service": "gateway",
-    "version": "1.0.0+f0e8eb65",
+    "version": "1.0.0+2d4ad4b9",
     "services": {
       "auth": "up",
       "order": "up"
@@ -151,7 +151,7 @@ $ cat ci/runs/105/result.json
       "auth": 200,
       "order": 200
     },
-    "checkedAt": "2026-12-08T09:07:29.570Z"
+    "checkedAt": "2026-12-08T09:29:56.148Z"
   }
 }
 

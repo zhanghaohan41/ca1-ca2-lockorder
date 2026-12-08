@@ -1,8 +1,8 @@
 $ cat ci/runs/102/summary.txt
-BUILD 102  develop  3f27061  SUCCESS
+BUILD 102  develop  2ab4de3  SUCCESS
 
-Checkout  SUCCESS       78ms
-Build     SUCCESS       154ms
+Checkout  SUCCESS       76ms
+Build     SUCCESS       149ms
 Test      NOT_EXECUTED  0ms
 Archive   NOT_EXECUTED  0ms
 Deploy    NOT_EXECUTED  0ms
@@ -15,23 +15,23 @@ $ cat ci/runs/102/result.json
   "build": "102",
   "branch": "develop",
   "ref": "develop",
-  "commit": "3f270617fbb57bcfe2027a9a8c3a5b3a94b1e0e7",
-  "shortCommit": "3f27061",
+  "commit": "2ab4de35beeff4327d5beaac14e75b1ae12cd648",
+  "shortCommit": "2ab4de3",
   "commitSubject": "docs: add README with team split, branch policy and deliverable index",
   "status": "SUCCESS",
-  "startedAt": "2026-12-08T09:05:53.947Z",
-  "finishedAt": "2026-12-08T09:05:54.272Z",
+  "startedAt": "2026-12-08T09:29:33.300Z",
+  "finishedAt": "2026-12-08T09:29:33.615Z",
   "stages": [
     {
       "name": "Checkout",
       "status": "SUCCESS",
-      "durationMs": 78,
+      "durationMs": 76,
       "log": "logs/01-checkout.log"
     },
     {
       "name": "Build",
       "status": "SUCCESS",
-      "durationMs": 154,
+      "durationMs": 149,
       "log": "logs/02-build.log"
     },
     {

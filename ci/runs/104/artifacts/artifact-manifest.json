@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T09:06:04.792Z",
+  "generatedAt": "2026-12-08T09:29:44.542Z",
   "artifacts": [
     {
       "name": "coverage/base.css",
@@ -25,12 +25,12 @@
     {
       "name": "coverage/index.html",
       "bytes": 4376,
-      "sha256": "a3dce6cfd5d80de22da1e5809e48740b3b2eefc4745f10847f94d7928ecbeb33"
+      "sha256": "2491e5eb1740dd2b781b049cb386ff94ca9dbeefe2a556ff8a41d95c769079b5"
     },
     {
       "name": "coverage/lock.js.html",
       "bytes": 29053,
-      "sha256": "f67841246f95bf9324dd5f510f6cd7f4fced5de9e3fd13258bb67eb4e1edd62f"
+      "sha256": "1d7266f8e8cd8187e68300236f79a6e81f84f49cac3d7caaf30d2193efb9aa06"
     },
     {
       "name": "coverage/prettify.css",
@@ -55,22 +55,22 @@
     {
       "name": "junit.xml",
       "bytes": 6612,
-      "sha256": "c6b93b977bafeb20e3b60110cee41de633a7eb4b6683379c120c7bde70f16997"
+      "sha256": "36458ce93cde89c1aa8d2027eb8707c024811e6e6e7ce0bcd3ff87625e67971f"
     },
     {
       "name": "manifest-auth.json",
       "bytes": 1070,
-      "sha256": "48f44bd523f73da0f2e43bb8368e164d99b3e304a3d636d60ff0e7cd3766a797"
+      "sha256": "9288024ccb4ae518e541a6347ceb33285621f57ff88f95504ecf45f8dd889188"
     },
     {
       "name": "manifest-gateway.json",
       "bytes": 935,
-      "sha256": "df826727c51ebb904cc46aad9e3e272fbcc4f556316e8a19fc1a7c69a5416d7e"
+      "sha256": "5178911d1c72754a822ac3b8ad57b33407ca753904cdf483a9d1f405fe044aeb"
     },
     {
       "name": "manifest-order.json",
       "bytes": 1220,
-      "sha256": "9254ee2b5b334072dc1b7c160ec356edc71c7a5a9a48003b6ca5b3ac8fc30daa"
+      "sha256": "658eaa78d73f16a47e486c2260444a52899f7d47d53918d23079d808731d9a76"
     }
   ]
 }

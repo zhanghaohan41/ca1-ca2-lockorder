@@ -1,11 +1,11 @@
 $ cat ci/runs/104/summary.txt
-BUILD 104  main  c3abe4a  SUCCESS
+BUILD 104  main  0e0aa44  SUCCESS
 
-Checkout  SUCCESS       76ms
-Build     SUCCESS       167ms
+Checkout  SUCCESS       73ms
+Build     SUCCESS       153ms
 Test      SUCCESS       1404ms
-Archive   SUCCESS       185ms
-Deploy    SUCCESS       1234ms
+Archive   SUCCESS       178ms
+Deploy    SUCCESS       1388ms
 
 artifacts: 14
 
@@ -14,24 +14,24 @@ $ cat ci/runs/104/result.json
   "jobName": "lockorder-ca2",
   "build": "104",
   "branch": "main",
-  "ref": "c3abe4af",
-  "commit": "c3abe4af7294f0ad0a6745c4dc41731f3949264a",
-  "shortCommit": "c3abe4a",
+  "ref": "0e0aa4485956f8cd88ac54fcdeb5ce0fa54a4b62",
+  "commit": "0e0aa4485956f8cd88ac54fcdeb5ce0fa54a4b62",
+  "shortCommit": "0e0aa44",
   "commitSubject": "fix(lock): restore ttl lower-bound guard after red build",
   "status": "SUCCESS",
-  "startedAt": "2026-12-08T09:06:02.858Z",
-  "finishedAt": "2026-12-08T09:06:06.174Z",
+  "startedAt": "2026-12-08T09:29:42.635Z",
+  "finishedAt": "2026-12-08T09:29:46.069Z",
   "stages": [
     {
       "name": "Checkout",
       "status": "SUCCESS",
-      "durationMs": 76,
+      "durationMs": 73,
       "log": "logs/01-checkout.log"
     },
     {
       "name": "Build",
       "status": "SUCCESS",
-      "durationMs": 167,
+      "durationMs": 153,
       "log": "logs/02-build.log"
     },
     {
@@ -43,13 +43,13 @@ $ cat ci/runs/104/result.json
     {
       "name": "Archive",
       "status": "SUCCESS",
-      "durationMs": 185,
+      "durationMs": 178,
       "log": "logs/04-archive.log"
     },
     {
       "name": "Deploy",
       "status": "SUCCESS",
-      "durationMs": 1234,
+      "durationMs": 1388,
       "log": "logs/05-deploy.log"
     }
   ],
@@ -81,13 +81,13 @@ $ cat ci/runs/104/result.json
     {
       "name": "coverage/index.html",
       "bytes": 4376,
-      "sha256": "a3dce6cfd5d80de22da1e5809e48740b3b2eefc4745f10847f94d7928ecbeb33",
+      "sha256": "2491e5eb1740dd2b781b049cb386ff94ca9dbeefe2a556ff8a41d95c769079b5",
       "path": "artifacts/coverage/index.html"
     },
     {
       "name": "coverage/lock.js.html",
       "bytes": 29053,
-      "sha256": "f67841246f95bf9324dd5f510f6cd7f4fced5de9e3fd13258bb67eb4e1edd62f",
+      "sha256": "1d7266f8e8cd8187e68300236f79a6e81f84f49cac3d7caaf30d2193efb9aa06",
       "path": "artifacts/coverage/lock.js.html"
     },
     {
@@ -117,32 +117,32 @@ $ cat ci/runs/104/result.json
     {
       "name": "junit.xml",
       "bytes": 6612,
-      "sha256": "c6b93b977bafeb20e3b60110cee41de633a7eb4b6683379c120c7bde70f16997",
+      "sha256": "36458ce93cde89c1aa8d2027eb8707c024811e6e6e7ce0bcd3ff87625e67971f",
       "path": "artifacts/junit.xml"
     },
     {
       "name": "manifest-auth.json",
       "bytes": 1070,
-      "sha256": "48f44bd523f73da0f2e43bb8368e164d99b3e304a3d636d60ff0e7cd3766a797",
+      "sha256": "9288024ccb4ae518e541a6347ceb33285621f57ff88f95504ecf45f8dd889188",
       "path": "artifacts/manifest-auth.json"
     },
     {
       "name": "manifest-gateway.json",
       "bytes": 935,
-      "sha256": "df826727c51ebb904cc46aad9e3e272fbcc4f556316e8a19fc1a7c69a5416d7e",
+      "sha256": "5178911d1c72754a822ac3b8ad57b33407ca753904cdf483a9d1f405fe044aeb",
       "path": "artifacts/manifest-gateway.json"
     },
     {
       "name": "manifest-order.json",
       "bytes": 1220,
-      "sha256": "9254ee2b5b334072dc1b7c160ec356edc71c7a5a9a48003b6ca5b3ac8fc30daa",
+      "sha256": "658eaa78d73f16a47e486c2260444a52899f7d47d53918d23079d808731d9a76",
       "path": "artifacts/manifest-order.json"
     }
   ],
   "health": {
     "status": "ok",
     "service": "gateway",
-    "version": "1.0.0+c3abe4af",
+    "version": "1.0.0+0e0aa448",
     "services": {
       "auth": "up",
       "order": "up"
@@ -151,7 +151,7 @@ $ cat ci/runs/104/result.json
       "auth": 200,
       "order": 200
     },
-    "checkedAt": "2026-12-08T09:06:06.163Z"
+    "checkedAt": "2026-12-08T09:29:46.059Z"
   }
 }
 

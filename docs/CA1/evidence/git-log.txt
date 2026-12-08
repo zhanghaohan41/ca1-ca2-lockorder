@@ -1,27 +1,35 @@
 $ git log --oneline --graph --decorate --all
-* f0e8eb6 (HEAD -> main, origin/main) chore(release): add coverage report, review records and CI run evidence
-* c3abe4a (tag: v1.0.1) fix(lock): restore ttl lower-bound guard after red build
-* 5e01766 refactor(lock): drop redundant ttl lower-bound guard
-*   2c3d1bf (tag: v1.0.0) Merge develop: release 1.0.0
+* 2d4ad4b (HEAD -> main, origin/main) chore(build): refresh manifests after the solo documentation update
+* 646f036 docs: adapt team split, reviews and methodology to the solo group
+* 456ce5b docs: keep the README inventory in sync with the evidence folder
+* 9f46888 chore(build): refresh manifests for the current source commit
+* 92b0bed docs: align sprint metrics with the recorded history
+* 36655e3 docs: show review-to-fix commit links in PR evidence
+* f3a2be8 fix(deploy): run post-deploy health checks from an ESM module
+* 48a2ca0 docs: add 16 screenshots, rollback/health evidence and build 105 run
+* 2f9aca2 chore(release): add coverage report, review records and CI run evidence
+* 0e0aa44 (tag: v1.0.1) fix(lock): restore ttl lower-bound guard after red build
+* 7305672 refactor(lock): drop redundant ttl lower-bound guard
+*   113f8f1 (tag: v1.0.0) Merge develop: release 1.0.0
 |\  
-| * 3f27061 (origin/develop, develop) docs: add README with team split, branch policy and deliverable index
-| * ee1ea0a docs(CA2): document service boundaries, contracts and CD trade-offs
-| * 90d3fc9 docs(CA1): add methodology comparison, test strategy and two retrospectives
-| * 18a8557 test(lock): add six fault-injection records proving red-to-green sensitivity
-| * b877a46 feat(deploy): immutable releases, health-gated switch and single-service rollback
-| * 2a509fc ci: add five-stage Jenkinsfile and an offline runner with branch gates
-| * 5656ec2 build: produce three hash-versioned services and validate OpenAPI contracts
-| * ddcd3d8 feat(gateway): add public entry point, proxy routing and aggregated health
-| *   36ef271 Merge PR #2: token auth and API/E2E coverage
+| * 2ab4de3 (origin/develop, develop) docs: add README with team split, branch policy and deliverable index
+| * 5830496 docs(CA2): document service boundaries, contracts and CD trade-offs
+| * 4e5ceeb docs(CA1): add methodology comparison, test strategy and two retrospectives
+| * e9cfac3 test(lock): add six fault-injection records proving red-to-green sensitivity
+| * 70f5753 feat(deploy): immutable releases, health-gated switch and single-service rollback
+| * cf145e4 ci: add five-stage Jenkinsfile and an offline runner with branch gates
+| * 62f276b build: produce three hash-versioned services and validate OpenAPI contracts
+| * 1dbcd32 feat(gateway): add public entry point, proxy routing and aggregated health
+| *   16e42a8 Merge PR #2: token auth and API/E2E coverage
 | |\  
-| | * cbe677d (origin/feature/token-auth, feature/token-auth) fix(auth): use timingSafeEqual, reject expired tokens, add expired-token test
-| | * 0a231df feat(auth): issue HMAC bearer tokens and cover 200/400/401/423 plus 3 journeys
+| | * 20b0ad1 (origin/feature/token-auth, feature/token-auth) fix(auth): use timingSafeEqual, reject expired tokens, add expired-token test
+| | * c2b182e feat(auth): issue HMAC bearer tokens and cover 200/400/401/423 plus 3 journeys
 | |/  
-| * ae02227 Merge PR #1: per-SKU TTL lock and order API
+| * c2c10ad Merge PR #1: per-SKU TTL lock and order API
 |/| 
-| * 078f6f4 (origin/feature/order-lock, feature/order-lock) fix(order): return Retry-After on 423 contention (review comment on the 423 branch)
-| * 7afc436 fix(lock): trim key and owner before validation (review comment on L36)
-| * 444aaf4 test(lock): cover input, ownership, contention, expiry, idempotency and restore
-| * 54564ce feat(lock): add TTL lock manager and order creation guarded by a SKU lease
+| * 0cf78fb (origin/feature/order-lock, feature/order-lock) fix(order): return Retry-After on 423 contention (review comment on the 423 branch)
+| * e323a61 fix(lock): trim key and owner before validation (review comment on L36)
+| * 95e43da test(lock): cover input, ownership, contention, expiry, idempotency and restore
+| * 1d5e754 feat(lock): add TTL lock manager and order creation guarded by a SKU lease
 |/  
-* 6995400 chore: initialize repository, toolchain and task briefs
+* 16f2770 chore: initialize repository, toolchain and task briefs

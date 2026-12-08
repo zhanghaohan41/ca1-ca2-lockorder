@@ -1,4 +1,4 @@
 $ git worktree add --detach --force V:\1\.ci-worktrees\build-105 main
 
-HEAD is now at f0e8eb6 chore(release): add coverage report, review records and CI run evidence
-Preparing worktree (detached HEAD f0e8eb6)
+HEAD is now at 2d4ad4b chore(build): refresh manifests after the solo documentation update
+Preparing worktree (detached HEAD 2d4ad4b)

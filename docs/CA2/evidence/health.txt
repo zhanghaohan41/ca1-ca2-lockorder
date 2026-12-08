@@ -2,7 +2,7 @@ $ curl -s http://127.0.0.1:4100/gateway/health
 {
   "status": "ok",
   "service": "gateway",
-  "version": "1.0.0+f0e8eb65",
+  "version": "1.0.0+2d4ad4b9",
   "services": {
     "auth": "up",
     "order": "up"
@@ -11,16 +11,16 @@ $ curl -s http://127.0.0.1:4100/gateway/health
     "auth": 200,
     "order": 200
   },
-  "checkedAt": "2026-12-08T09:07:43.000Z"
+  "checkedAt": "2026-12-08T09:30:20.564Z"
 }
 {
   "status": "up",
   "service": "auth",
-  "version": "1.0.0+f0e8eb65"
+  "version": "1.0.0+2d4ad4b9"
 }
 {
   "status": "up",
   "service": "order",
-  "version": "1.0.0+2c3d1bfa",
+  "version": "1.0.0+0e0aa448",
   "activeLocks": 0
 }

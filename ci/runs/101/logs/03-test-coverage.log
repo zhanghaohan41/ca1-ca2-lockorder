@@ -1,37 +1,37 @@
 $ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe V:\1\node_modules\c8\bin\c8.js --include=src/lock.js --all --reporter=text --reporter=html --reporter=json-summary --report-dir=build/coverage --check-coverage --lines 100 node --test test/lock.test.js
 
 ▶ A. 输入校验与边界
-  ✔ rejects non-string and blank keys (1.4076ms)
-  ✔ rejects blank owners (0.1954ms)
-  ✔ rejects non-integer and out-of-range TTL values (0.2722ms)
-  ✔ normalizes surrounding whitespace in key and owner (0.2212ms)
-✔ A. 输入校验与边界 (3.4598ms)
+  ✔ rejects non-string and blank keys (1.3564ms)
+  ✔ rejects blank owners (0.1682ms)
+  ✔ rejects non-integer and out-of-range TTL values (0.2646ms)
+  ✔ normalizes surrounding whitespace in key and owner (0.2341ms)
+✔ A. 输入校验与边界 (3.3132ms)
 ▶ B. 权限与所有权
-  ✔ rejects release by a non-owner (0.2552ms)
-  ✔ rejects renew by a non-owner (0.2622ms)
-✔ B. 权限与所有权 (0.658ms)
+  ✔ rejects release by a non-owner (0.2452ms)
+  ✔ rejects renew by a non-owner (0.2404ms)
+✔ B. 权限与所有权 (0.6143ms)
 ▶ C. 并发与互斥
-  ✔ rejects a second acquire while the lease is active (1.0361ms)
-  ✔ allows different keys to be held concurrently (0.1601ms)
-  ✔ allows the key to be acquired again after release (0.1138ms)
-✔ C. 并发与互斥 (1.4638ms)
+  ✔ rejects a second acquire while the lease is active (0.896ms)
+  ✔ allows different keys to be held concurrently (0.1574ms)
+  ✔ allows the key to be acquired again after release (0.117ms)
+✔ C. 并发与互斥 (1.3322ms)
 ▶ D. 时间与过期
-  ✔ allows re-acquire after the previous lease expired (0.2542ms)
-  ✔ reports unlocked and no owner after expiry (0.1085ms)
-  ✔ renew extends the lease expiry (0.1012ms)
-  ✔ renew of an unknown key fails with NOT_FOUND (0.1301ms)
-  ✔ renew of an expired key fails with EXPIRED and purges it (0.1244ms)
-✔ D. 时间与过期 (0.9473ms)
+  ✔ allows re-acquire after the previous lease expired (0.2562ms)
+  ✔ reports unlocked and no owner after expiry (0.1028ms)
+  ✔ renew extends the lease expiry (0.1217ms)
+  ✔ renew of an unknown key fails with NOT_FOUND (0.1375ms)
+  ✔ renew of an expired key fails with EXPIRED and purges it (0.1296ms)
+✔ D. 时间与过期 (0.9571ms)
 ▶ E. 状态机与幂等
-  ✔ release is idempotent and returns false the second time (0.1132ms)
-  ✔ release of an unknown key returns false (0.0709ms)
-  ✔ release of an expired lease returns false and purges it (0.0808ms)
-  ✔ purgeExpired removes only expired entries (0.5231ms)
-✔ E. 状态机与幂等 (0.9344ms)
+  ✔ release is idempotent and returns false the second time (0.113ms)
+  ✔ release of an unknown key returns false (0.0736ms)
+  ✔ release of an expired lease returns false and purges it (0.0833ms)
+  ✔ purgeExpired removes only expired entries (0.1354ms)
+✔ E. 状态机与幂等 (0.5412ms)
 ▶ F. 故障与恢复
-  ✔ snapshot and restore preserve active leases (0.269ms)
-  ✔ restore rejects malformed snapshots without clearing current state (0.255ms)
-✔ F. 故障与恢复 (0.6321ms)
+  ✔ snapshot and restore preserve active leases (0.2742ms)
+  ✔ restore rejects malformed snapshots without clearing current state (0.2383ms)
+✔ F. 故障与恢复 (0.6254ms)
 ℹ tests 20
 ℹ suites 6
 ℹ pass 20
@@ -39,7 +39,7 @@ $ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 148.3955
+ℹ duration_ms 123.4246
 ----------|---------|----------|---------|---------|-------------------
 File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
 ----------|---------|----------|---------|---------|-------------------
