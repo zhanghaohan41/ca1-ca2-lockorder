@@ -39,7 +39,7 @@ function requireNonEmptyString(value, field) {
 }
 
 function requireTtl(ttlMs, minTtlMs, maxTtlMs) {
-  if (!Number.isInteger(ttlMs) || ttlMs > maxTtlMs) {
+  if (!Number.isInteger(ttlMs) || ttlMs < minTtlMs || ttlMs > maxTtlMs) {
     throw new LockError(
       LOCK_ERROR.INVALID,
       "ttlMs must be an integer in [" + minTtlMs + ", " + maxTtlMs + "]",
