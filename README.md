@@ -48,7 +48,7 @@ dist/<service>/manifest.json
 
 - GitHub：https://github.com/zhanghaohan41/ca1-ca2-lockorder
 - 已推送 `main`、`develop`、`feature/order-lock`、`feature/token-auth` 和标签 `v1.0.0/v1.0.1`。
-- 两个 PR 均为行级评论 + 修复 commit 后合并；证据在 `docs/CA1/reviews/`。
+- 两个 PR：[#1](https://github.com/zhanghaohan41/ca1-ca2-lockorder/pull/1)、[#2](https://github.com/zhanghaohan41/ca1-ca2-lockorder/pull/2)，均为行级评论 + 修复 commit 后合并；证据在 `docs/CA1/reviews/`。
 
 ## 分支与流水线
 
