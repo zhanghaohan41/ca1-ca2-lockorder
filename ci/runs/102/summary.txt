@@ -1,0 +1,9 @@
+BUILD 102  develop  2ab4de3  SUCCESS
+
+Checkout  SUCCESS       76ms
+Build     SUCCESS       149ms
+Test      NOT_EXECUTED  0ms
+Archive   NOT_EXECUTED  0ms
+Deploy    NOT_EXECUTED  0ms
+
+artifacts: 0

@@ -1,0 +1,9 @@
+$ bash scripts/rollback.sh order
+
+START=1796722209135
+[rollback] service=order
+[rollback] from=1.0.0+2d4ad4b9 -> to=1.0.0+0e0aa448
+[rollback] duration_ms=341 health=up
+[rollback] gateway health auth=up order=up
+END=1796722209591
+$((END-START)) = 456 ms

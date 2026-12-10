@@ -1,0 +1,9 @@
+BUILD 103  main  7305672  FAILURE
+
+Checkout  SUCCESS       74ms
+Build     SUCCESS       180ms
+Test      FAILED        1397ms
+Archive   NOT_EXECUTED  0ms
+Deploy    NOT_EXECUTED  0ms
+
+artifacts: 0

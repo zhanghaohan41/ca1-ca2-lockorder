@@ -1,0 +1,143 @@
+$ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe V:\1\node_modules\c8\bin\c8.js --include=src/lock.js --all --reporter=text --reporter=html --reporter=json-summary --report-dir=build/coverage --check-coverage --lines 100 node --test test/lock.test.js
+
+▶ A. 输入校验与边界
+  ✔ rejects non-string and blank keys (1.7232ms)
+  ✔ rejects blank owners (0.1992ms)
+  ✖ rejects non-integer and out-of-range TTL values (0.6953ms)
+  ✔ normalizes surrounding whitespace in key and owner (0.199ms)
+✖ A. 输入校验与边界 (4.3165ms)
+▶ B. 权限与所有权
+  ✔ rejects release by a non-owner (0.2468ms)
+  ✔ rejects renew by a non-owner (0.2445ms)
+✔ B. 权限与所有权 (0.6229ms)
+▶ C. 并发与互斥
+  ✔ rejects a second acquire while the lease is active (1.0444ms)
+  ✔ allows different keys to be held concurrently (0.2408ms)
+  ✔ allows the key to be acquired again after release (0.1432ms)
+✔ C. 并发与互斥 (1.6063ms)
+▶ D. 时间与过期
+  ✔ allows re-acquire after the previous lease expired (0.2832ms)
+  ✔ reports unlocked and no owner after expiry (0.129ms)
+  ✔ renew extends the lease expiry (0.1029ms)
+  ✔ renew of an unknown key fails with NOT_FOUND (0.1459ms)
+  ✔ renew of an expired key fails with EXPIRED and purges it (0.1424ms)
+✔ D. 时间与过期 (1.0022ms)
+▶ E. 状态机与幂等
+  ✔ release is idempotent and returns false the second time (0.1211ms)
+  ✔ release of an unknown key returns false (0.0705ms)
+  ✔ release of an expired lease returns false and purges it (0.0812ms)
+  ✔ purgeExpired removes only expired entries (0.16ms)
+✔ E. 状态机与幂等 (0.5788ms)
+▶ F. 故障与恢复
+  ✔ snapshot and restore preserve active leases (0.2865ms)
+  ✔ restore rejects malformed snapshots without clearing current state (0.2633ms)
+✔ F. 故障与恢复 (0.6548ms)
+ℹ tests 20
+ℹ suites 6
+ℹ pass 19
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 126.2353
+
+✖ failing tests:
+
+test at test\lock.test.js:35:3
+✖ rejects non-integer and out-of-range TTL values (0.6953ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception: ttl 0 should be rejected
+      at TestContext.<anonymous> (file:///V:/1/.ci-worktrees/build-103/test/lock.test.js:38:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |   97.35 |    98.27 |     100 |   97.35 |                   
+ lock.js  |   97.35 |    98.27 |     100 |   97.35 | 43-48             
+----------|---------|----------|---------|---------|-------------------
+ERROR: Coverage for lines (97.35%) does not meet global threshold (100%)
+
+
+$ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=build/reports/junit.xml
+
+▶ 接口四类路径
+  ✔ 200: login, create an order and read it back through the gateway (40.0238ms)
+  ✔ 400: invalid credentials payload and invalid order payload (17.969ms)
+  ✔ 401: missing, malformed and expired tokens are rejected (8.3688ms)
+  ✔ 423: a SKU that is already locked returns Retry-After (4.7827ms)
+  ✔ health endpoint reports both upstream services as up (2.7329ms)
+✔ 接口四类路径 (84.7732ms)
+▶ E2E 三条用户旅程
+  ✔ 旅程 1：登录 → 下单 → 查询订单 (63.5371ms)
+  ✔ 旅程 2：未登录被拒 → 登录 → 参数错误被拒 → 修正后成功 (28.1351ms)
+  ✔ 旅程 3：并发抢购 → 一方 423 → 稍后重试成功 (590.9686ms)
+✔ E2E 三条用户旅程 (684.0539ms)
+▶ A. 输入校验与边界
+  ✔ rejects non-string and blank keys (1.1465ms)
+  ✔ rejects blank owners (0.1977ms)
+  ✖ rejects non-integer and out-of-range TTL values (0.6008ms)
+  ✔ normalizes surrounding whitespace in key and owner (0.1996ms)
+✖ A. 输入校验与边界 (3.3049ms)
+▶ B. 权限与所有权
+  ✔ rejects release by a non-owner (0.3258ms)
+  ✔ rejects renew by a non-owner (0.2148ms)
+✔ B. 权限与所有权 (0.7262ms)
+▶ C. 并发与互斥
+  ✔ rejects a second acquire while the lease is active (0.2512ms)
+  ✔ allows different keys to be held concurrently (0.1806ms)
+  ✔ allows the key to be acquired again after release (0.2122ms)
+✔ C. 并发与互斥 (0.9128ms)
+▶ D. 时间与过期
+  ✔ allows re-acquire after the previous lease expired (1.5313ms)
+  ✔ reports unlocked and no owner after expiry (0.2132ms)
+  ✔ renew extends the lease expiry (0.1421ms)
+  ✔ renew of an unknown key fails with NOT_FOUND (0.2232ms)
+  ✔ renew of an expired key fails with EXPIRED and purges it (0.164ms)
+✔ D. 时间与过期 (2.6544ms)
+▶ E. 状态机与幂等
+  ✔ release is idempotent and returns false the second time (0.1557ms)
+  ✔ release of an unknown key returns false (0.0759ms)
+  ✔ release of an expired lease returns false and purges it (0.0802ms)
+  ✔ purgeExpired removes only expired entries (0.1278ms)
+✔ E. 状态机与幂等 (0.5889ms)
+▶ F. 故障与恢复
+  ✔ snapshot and restore preserve active leases (0.2284ms)
+  ✔ restore rejects malformed snapshots without clearing current state (0.2826ms)
+✔ F. 故障与恢复 (0.6089ms)
+ℹ tests 28
+ℹ suites 8
+ℹ pass 27
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 832.4859
+
+✖ failing tests:
+
+test at test\lock.test.js:35:3
+✖ rejects non-integer and out-of-range TTL values (0.6008ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception: ttl 0 should be rejected
+      at TestContext.<anonymous> (file:///V:/1/.ci-worktrees/build-103/test/lock.test.js:38:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

@@ -1,0 +1,59 @@
+$ cat ci/runs/102/summary.txt
+BUILD 102  develop  2ab4de3  SUCCESS
+
+Checkout  SUCCESS       76ms
+Build     SUCCESS       149ms
+Test      NOT_EXECUTED  0ms
+Archive   NOT_EXECUTED  0ms
+Deploy    NOT_EXECUTED  0ms
+
+artifacts: 0
+
+$ cat ci/runs/102/result.json
+{
+  "jobName": "lockorder-ca2",
+  "build": "102",
+  "branch": "develop",
+  "ref": "develop",
+  "commit": "2ab4de35beeff4327d5beaac14e75b1ae12cd648",
+  "shortCommit": "2ab4de3",
+  "commitSubject": "docs: add README with team split, branch policy and deliverable index",
+  "status": "SUCCESS",
+  "startedAt": "2026-12-08T09:29:33.300Z",
+  "finishedAt": "2026-12-08T09:29:33.615Z",
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS",
+      "durationMs": 76,
+      "log": "logs/01-checkout.log"
+    },
+    {
+      "name": "Build",
+      "status": "SUCCESS",
+      "durationMs": 149,
+      "log": "logs/02-build.log"
+    },
+    {
+      "name": "Test",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    },
+    {
+      "name": "Archive",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    },
+    {
+      "name": "Deploy",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    }
+  ],
+  "artifacts": [],
+  "health": null
+}
+

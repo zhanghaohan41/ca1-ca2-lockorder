@@ -1,0 +1,8 @@
+{
+  "name": "@lockorder/gateway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "services/gateway/src/server.js",
+  "description": "Gateway Service built by lockorder-platform"
+}

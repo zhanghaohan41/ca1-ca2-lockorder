@@ -1,0 +1,7 @@
+$ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe scripts/deploy.mjs --all
+
+[deploy] auth    1.0.0+0e0aa448          health=up link=target\current\auth
+[deploy] order   1.0.0+0e0aa448          health=up link=target\current\order
+[deploy] gateway 1.0.0+0e0aa448          health=ok link=target\current\gateway
+[deploy] gateway health auth=up order=up
+[deploy] done: auth, order, gateway

@@ -1,0 +1,8 @@
+{
+  "name": "@lockorder/order",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "services/order/src/server.js",
+  "description": "Order Service built by lockorder-platform"
+}

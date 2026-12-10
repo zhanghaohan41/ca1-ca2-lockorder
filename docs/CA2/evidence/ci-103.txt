@@ -1,0 +1,59 @@
+$ cat ci/runs/103/summary.txt
+BUILD 103  main  7305672  FAILURE
+
+Checkout  SUCCESS       74ms
+Build     SUCCESS       180ms
+Test      FAILED        1397ms
+Archive   NOT_EXECUTED  0ms
+Deploy    NOT_EXECUTED  0ms
+
+artifacts: 0
+
+$ cat ci/runs/103/result.json
+{
+  "jobName": "lockorder-ca2",
+  "build": "103",
+  "branch": "main",
+  "ref": "730567290c987fd0af34e4d4c0747f56547b598c",
+  "commit": "730567290c987fd0af34e4d4c0747f56547b598c",
+  "shortCommit": "7305672",
+  "commitSubject": "refactor(lock): drop redundant ttl lower-bound guard",
+  "status": "FAILURE",
+  "startedAt": "2026-12-08T09:29:37.633Z",
+  "finishedAt": "2026-12-08T09:29:39.404Z",
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS",
+      "durationMs": 74,
+      "log": "logs/01-checkout.log"
+    },
+    {
+      "name": "Build",
+      "status": "SUCCESS",
+      "durationMs": 180,
+      "log": "logs/02-build.log"
+    },
+    {
+      "name": "Test",
+      "status": "FAILED",
+      "durationMs": 1397,
+      "log": "logs/03-test.log"
+    },
+    {
+      "name": "Archive",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    },
+    {
+      "name": "Deploy",
+      "status": "NOT_EXECUTED",
+      "durationMs": 0,
+      "log": null
+    }
+  ],
+  "artifacts": [],
+  "health": null
+}
+

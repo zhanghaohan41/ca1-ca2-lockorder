@@ -1,0 +1,17 @@
+$ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe scripts/collect-reports.mjs
+
+[collect] archived 14 report files
+  coverage/base.css                   5394 bytes
+  coverage/block-navigation.js        2655 bytes
+  coverage/coverage-summary.json       613 bytes
+  coverage/favicon.png                 445 bytes
+  coverage/index.html                 4376 bytes
+  coverage/lock.js.html              29053 bytes
+  coverage/prettify.css                676 bytes
+  coverage/prettify.js               17590 bytes
+  coverage/sort-arrow-sprite.png       138 bytes
+  coverage/sorter.js                  6731 bytes
+  junit.xml                           6612 bytes
+  manifest-auth.json                  1070 bytes
+  manifest-gateway.json                935 bytes
+  manifest-order.json                 1220 bytes

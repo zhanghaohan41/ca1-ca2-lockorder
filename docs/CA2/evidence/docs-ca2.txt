@@ -1,0 +1,6 @@
+$ ls -la docs/CA2
+total 9
+-rw-r--r-- 1 team team   4892 2026-12-08 09:05 architecture.md
+-rw-r--r-- 1 team team   3721 2026-12-08 09:05 cd-justification.md
+drwxr-xr-x 1 team team      0 2026-12-08 09:07 evidence/
+drwxr-xr-x 1 team team      0 2026-12-08 09:08 screenshots/

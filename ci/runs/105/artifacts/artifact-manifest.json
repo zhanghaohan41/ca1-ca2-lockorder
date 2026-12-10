@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T09:29:54.841Z",
+  "artifacts": [
+    {
+      "name": "coverage/base.css",
+      "bytes": 5394,
+      "sha256": "3f876e51f0a46864ffa7665b4b7a1f5fb5f6f37fb6a28f014e2b12d82962c852"
+    },
+    {
+      "name": "coverage/block-navigation.js",
+      "bytes": 2655,
+      "sha256": "cd8db34b1fbeb973354a93f8b4133c7c7eab34cdda9429a0434be91384783b7e"
+    },
+    {
+      "name": "coverage/coverage-summary.json",
+      "bytes": 613,
+      "sha256": "629da6eee6c84d45bbc8658e4f781e211ed97c7d7ea6eb72179d1a409e6638ef"
+    },
+    {
+      "name": "coverage/favicon.png",
+      "bytes": 445,
+      "sha256": "5b0cfd52dc0bfbe544f4e1a9c77aa46b8629b0e0aad6c54f95eef457b86c2a89"
+    },
+    {
+      "name": "coverage/index.html",
+      "bytes": 4376,
+      "sha256": "144abd4f317bbb821f23e71f032b09217bc017fdde846d2ed71ecaee1a82a5d6"
+    },
+    {
+      "name": "coverage/lock.js.html",
+      "bytes": 29053,
+      "sha256": "25ba076b88e3f50b9dc43a18f43bdf089441b0599b0785b6ab2f35c768a76165"
+    },
+    {
+      "name": "coverage/prettify.css",
+      "bytes": 676,
+      "sha256": "ea3fe433f9450698ca8a230271688e7aeec12f99c8a7ef6c94379abb38f27823"
+    },
+    {
+      "name": "coverage/prettify.js",
+      "bytes": 17590,
+      "sha256": "fa1b1e1b906ddcfa08b46f161c0f924f506e1a31b4f3e09b8caaa2463ef52c18"
+    },
+    {
+      "name": "coverage/sort-arrow-sprite.png",
+      "bytes": 138,
+      "sha256": "42c895355f9838ede83fdfdca90127d8471aefed5ecf5342374f65ec7c3f10ab"
+    },
+    {
+      "name": "coverage/sorter.js",
+      "bytes": 6731,
+      "sha256": "f8cc5d157379d844fd695ad567b6c29b3c1f0812964ddf6f95c26327e434bab5"
+    },
+    {
+      "name": "junit.xml",
+      "bytes": 6612,
+      "sha256": "09e5ffe45546b946e4dbbd287acbe5292b835a4f852388f69e467d0da6e15050"
+    },
+    {
+      "name": "manifest-auth.json",
+      "bytes": 1070,
+      "sha256": "8b721f3a914063da796b4cc69caa47c2fe7f556ccd0692620d5ecf81ca88af2f"
+    },
+    {
+      "name": "manifest-gateway.json",
+      "bytes": 935,
+      "sha256": "9dd510f6ecabc2d04bb8a098474796277c84e6dc3eb3c8f6ab3236016f738909"
+    },
+    {
+      "name": "manifest-order.json",
+      "bytes": 1220,
+      "sha256": "a829bbd3afa1dd6880193e20da613b379b260e6c4b53644470f651e17e28f0e8"
+    }
+  ]
+}

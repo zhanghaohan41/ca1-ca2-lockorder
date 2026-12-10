@@ -1,0 +1,9 @@
+$ git branch -a -vv
+develop                           2ab4de3 [origin/develop] docs: add README with team split, branch policy and deliverable index
+  feature/order-lock                0cf78fb [origin/feature/order-lock] fix(order): return Retry-After on 423 contention (review comment on the 423 branch)
+  feature/token-auth                20b0ad1 [origin/feature/token-auth] fix(auth): use timingSafeEqual, reject expired tokens, add expired-token test
+* main                              2d4ad4b [origin/main] chore(build): refresh manifests after the solo documentation update
+  remotes/origin/develop            2ab4de3 docs: add README with team split, branch policy and deliverable index
+  remotes/origin/feature/order-lock 0cf78fb fix(order): return Retry-After on 423 contention (review comment on the 423 branch)
+  remotes/origin/feature/token-auth 20b0ad1 fix(auth): use timingSafeEqual, reject expired tokens, add expired-token test
+  remotes/origin/main               2d4ad4b chore(build): refresh manifests after the solo documentation update

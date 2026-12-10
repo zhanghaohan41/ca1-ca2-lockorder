@@ -1,0 +1,48 @@
+$ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe V:\1\node_modules\c8\bin\c8.js --include=src/lock.js --all --reporter=text --reporter=html --reporter=json-summary --report-dir=build/coverage --check-coverage --lines 100 node --test test/lock.test.js
+
+▶ A. 输入校验与边界
+  ✔ rejects non-string and blank keys (1.3372ms)
+  ✔ rejects blank owners (0.1721ms)
+  ✔ rejects non-integer and out-of-range TTL values (0.2472ms)
+  ✔ normalizes surrounding whitespace in key and owner (0.2213ms)
+✔ A. 输入校验与边界 (3.2533ms)
+▶ B. 权限与所有权
+  ✔ rejects release by a non-owner (0.2784ms)
+  ✔ rejects renew by a non-owner (0.2403ms)
+✔ B. 权限与所有权 (0.6468ms)
+▶ C. 并发与互斥
+  ✔ rejects a second acquire while the lease is active (0.9867ms)
+  ✔ allows different keys to be held concurrently (0.1619ms)
+  ✔ allows the key to be acquired again after release (0.128ms)
+✔ C. 并发与互斥 (1.4369ms)
+▶ D. 时间与过期
+  ✔ allows re-acquire after the previous lease expired (0.2469ms)
+  ✔ reports unlocked and no owner after expiry (0.108ms)
+  ✔ renew extends the lease expiry (0.1025ms)
+  ✔ renew of an unknown key fails with NOT_FOUND (0.1311ms)
+  ✔ renew of an expired key fails with EXPIRED and purges it (0.128ms)
+✔ D. 时间与过期 (0.9458ms)
+▶ E. 状态机与幂等
+  ✔ release is idempotent and returns false the second time (0.1142ms)
+  ✔ release of an unknown key returns false (0.0695ms)
+  ✔ release of an expired lease returns false and purges it (0.0907ms)
+  ✔ purgeExpired removes only expired entries (0.1408ms)
+✔ E. 状态机与幂等 (0.5571ms)
+▶ F. 故障与恢复
+  ✔ snapshot and restore preserve active leases (0.287ms)
+  ✔ restore rejects malformed snapshots without clearing current state (0.2476ms)
+✔ F. 故障与恢复 (0.6447ms)
+ℹ tests 20
+ℹ suites 6
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 121.855
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |     100 |      100 |     100 |     100 |                   
+ lock.js  |     100 |      100 |     100 |     100 |                   
+----------|---------|----------|---------|---------|-------------------

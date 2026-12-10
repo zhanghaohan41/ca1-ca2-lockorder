@@ -1,0 +1,6 @@
+$ C:\Users\ZHH\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe scripts/build.mjs
+
+[build] main@73056729 build=103 out=dist
+  auth    1.0.0+73056729            4 files  contentHash=7f9bdbe7352600a0
+  order   1.0.0+73056729            5 files  contentHash=29f58093b159055a
+  gateway 1.0.0+73056729            3 files  contentHash=9aa8494a9a1e7602

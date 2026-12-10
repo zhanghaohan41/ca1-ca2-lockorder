@@ -1,0 +1,157 @@
+$ cat ci/runs/104/summary.txt
+BUILD 104  main  0e0aa44  SUCCESS
+
+Checkout  SUCCESS       73ms
+Build     SUCCESS       153ms
+Test      SUCCESS       1404ms
+Archive   SUCCESS       178ms
+Deploy    SUCCESS       1388ms
+
+artifacts: 14
+
+$ cat ci/runs/104/result.json
+{
+  "jobName": "lockorder-ca2",
+  "build": "104",
+  "branch": "main",
+  "ref": "0e0aa4485956f8cd88ac54fcdeb5ce0fa54a4b62",
+  "commit": "0e0aa4485956f8cd88ac54fcdeb5ce0fa54a4b62",
+  "shortCommit": "0e0aa44",
+  "commitSubject": "fix(lock): restore ttl lower-bound guard after red build",
+  "status": "SUCCESS",
+  "startedAt": "2026-12-08T09:29:42.635Z",
+  "finishedAt": "2026-12-08T09:29:46.069Z",
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS",
+      "durationMs": 73,
+      "log": "logs/01-checkout.log"
+    },
+    {
+      "name": "Build",
+      "status": "SUCCESS",
+      "durationMs": 153,
+      "log": "logs/02-build.log"
+    },
+    {
+      "name": "Test",
+      "status": "SUCCESS",
+      "durationMs": 1404,
+      "log": "logs/03-test.log"
+    },
+    {
+      "name": "Archive",
+      "status": "SUCCESS",
+      "durationMs": 178,
+      "log": "logs/04-archive.log"
+    },
+    {
+      "name": "Deploy",
+      "status": "SUCCESS",
+      "durationMs": 1388,
+      "log": "logs/05-deploy.log"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "coverage/base.css",
+      "bytes": 5394,
+      "sha256": "3f876e51f0a46864ffa7665b4b7a1f5fb5f6f37fb6a28f014e2b12d82962c852",
+      "path": "artifacts/coverage/base.css"
+    },
+    {
+      "name": "coverage/block-navigation.js",
+      "bytes": 2655,
+      "sha256": "cd8db34b1fbeb973354a93f8b4133c7c7eab34cdda9429a0434be91384783b7e",
+      "path": "artifacts/coverage/block-navigation.js"
+    },
+    {
+      "name": "coverage/coverage-summary.json",
+      "bytes": 613,
+      "sha256": "f55c5436d6c8eca5ce2ceeb82ec9f20278c3bd5c3d7629982894763a6777c688",
+      "path": "artifacts/coverage/coverage-summary.json"
+    },
+    {
+      "name": "coverage/favicon.png",
+      "bytes": 445,
+      "sha256": "5b0cfd52dc0bfbe544f4e1a9c77aa46b8629b0e0aad6c54f95eef457b86c2a89",
+      "path": "artifacts/coverage/favicon.png"
+    },
+    {
+      "name": "coverage/index.html",
+      "bytes": 4376,
+      "sha256": "2491e5eb1740dd2b781b049cb386ff94ca9dbeefe2a556ff8a41d95c769079b5",
+      "path": "artifacts/coverage/index.html"
+    },
+    {
+      "name": "coverage/lock.js.html",
+      "bytes": 29053,
+      "sha256": "1d7266f8e8cd8187e68300236f79a6e81f84f49cac3d7caaf30d2193efb9aa06",
+      "path": "artifacts/coverage/lock.js.html"
+    },
+    {
+      "name": "coverage/prettify.css",
+      "bytes": 676,
+      "sha256": "ea3fe433f9450698ca8a230271688e7aeec12f99c8a7ef6c94379abb38f27823",
+      "path": "artifacts/coverage/prettify.css"
+    },
+    {
+      "name": "coverage/prettify.js",
+      "bytes": 17590,
+      "sha256": "fa1b1e1b906ddcfa08b46f161c0f924f506e1a31b4f3e09b8caaa2463ef52c18",
+      "path": "artifacts/coverage/prettify.js"
+    },
+    {
+      "name": "coverage/sort-arrow-sprite.png",
+      "bytes": 138,
+      "sha256": "42c895355f9838ede83fdfdca90127d8471aefed5ecf5342374f65ec7c3f10ab",
+      "path": "artifacts/coverage/sort-arrow-sprite.png"
+    },
+    {
+      "name": "coverage/sorter.js",
+      "bytes": 6731,
+      "sha256": "f8cc5d157379d844fd695ad567b6c29b3c1f0812964ddf6f95c26327e434bab5",
+      "path": "artifacts/coverage/sorter.js"
+    },
+    {
+      "name": "junit.xml",
+      "bytes": 6612,
+      "sha256": "36458ce93cde89c1aa8d2027eb8707c024811e6e6e7ce0bcd3ff87625e67971f",
+      "path": "artifacts/junit.xml"
+    },
+    {
+      "name": "manifest-auth.json",
+      "bytes": 1070,
+      "sha256": "9288024ccb4ae518e541a6347ceb33285621f57ff88f95504ecf45f8dd889188",
+      "path": "artifacts/manifest-auth.json"
+    },
+    {
+      "name": "manifest-gateway.json",
+      "bytes": 935,
+      "sha256": "5178911d1c72754a822ac3b8ad57b33407ca753904cdf483a9d1f405fe044aeb",
+      "path": "artifacts/manifest-gateway.json"
+    },
+    {
+      "name": "manifest-order.json",
+      "bytes": 1220,
+      "sha256": "658eaa78d73f16a47e486c2260444a52899f7d47d53918d23079d808731d9a76",
+      "path": "artifacts/manifest-order.json"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "service": "gateway",
+    "version": "1.0.0+0e0aa448",
+    "services": {
+      "auth": "up",
+      "order": "up"
+    },
+    "upstream": {
+      "auth": 200,
+      "order": 200
+    },
+    "checkedAt": "2026-12-08T09:29:46.059Z"
+  }
+}
+

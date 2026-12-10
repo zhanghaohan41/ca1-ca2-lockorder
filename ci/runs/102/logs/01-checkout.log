@@ -1,0 +1,4 @@
+$ git worktree add --detach --force V:\1\.ci-worktrees\build-102 develop
+
+HEAD is now at 2ab4de3 docs: add README with team split, branch policy and deliverable index
+Preparing worktree (detached HEAD 2ab4de3)

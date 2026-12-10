@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "service": "order",
+  "displayName": "Order Service",
+  "packageVersion": "1.0.0",
+  "version": "1.0.0+113f8f17",
+  "commit": "113f8f1765f8ebad2c77d6664616ce89c78e47f2",
+  "commitShort": "113f8f17",
+  "branch": "main",
+  "buildNumber": "101",
+  "builtAt": "2026-12-08T09:29:24.746Z",
+  "entry": "services/order/src/server.js",
+  "port": 4102,
+  "contentHash": "1c2e1b965242e4be4ca6d0834cdafcab6ded8b63c8fca8928acc2288bdcc2e65",
+  "files": [
+    {
+      "path": "package.json",
+      "bytes": 198,
+      "sha256": "8f3ad0422afbab8e19bc35be535d0cbc4617f2a33b59d16a8b6c741b39e340ce"
+    },
+    {
+      "path": "services/order/src/server.js",
+      "bytes": 5145,
+      "sha256": "8fe9a6762e015c42e14d7f79076fc87b0c3f31148604cc4d26c0aea055522204"
+    },
+    {
+      "path": "src/http.js",
+      "bytes": 1136,
+      "sha256": "58869a2a1d5c2b0c8472c1c60bc52a1f782534c5560ed70ebe80c3938268a555"
+    },
+    {
+      "path": "src/lock.js",
+      "bytes": 6388,
+      "sha256": "29991edd9a336cd345964882ad9db573c0047a8f91b0e256ce0d2e527ff5e37e"
+    },
+    {
+      "path": "src/token.js",
+      "bytes": 1661,
+      "sha256": "a3dbfdf763408dca7c7ecf15bd7a5edc56b88ee6250f035f3118bb578f6c9149"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+$ node scripts/demo-api.mjs
+
+[200] POST /auth/login (valid)                    token=eyJzdWIiOiJkZW1vIi...
+[400] POST /auth/login (missing password)         {"error":"INVALID_REQUEST","message":"username and password are required"}
+[401] GET /orders (no token)                      {"error":"MISSING_TOKEN","message":"Authorization: Bearer <token> is required"}
+[400] POST /orders (qty=0)                        {"error":"VALIDATION_FAILED","message":"sku must match [A-Z0-9-]{3,32} and qty must be an integer between 1 and 99"}
+[201] POST /orders (valid)                        order=ord-0001
+[423] POST /orders (sku locked)                   Retry-After=1 error=RESOURCE_LOCKED
+[200] GET /orders/:id (owner)                     sku=SKU-200
+[200] GET /gateway/health                         auth=up order=up
+
+E2E journey 3 (concurrent same SKU): statuses=201,423 (201=winner, 423=loser)
