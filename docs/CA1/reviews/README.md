@@ -6,7 +6,7 @@
 
 - 作者 / 评审：张皓涵（单人组自审）
 - 分支：`feature/order-lock` → `develop`
-- 合并 commit：`8efe6498`
+- 合并 commit：`4ad2406b`
 - 评审页面数据：`PR-001.json`（含真实 git diff）
 
 | # | 文件:行 | 评论 | 后续修复 |
@@ -18,7 +18,7 @@
 
 - 作者 / 评审：张皓涵（单人组自审）
 - 分支：`feature/token-auth` → `develop`
-- 合并 commit：`dea9bf3c`
+- 合并 commit：`ea5d1ecc`
 - 评审页面数据：`PR-002.json`（含真实 git diff）
 
 | # | 文件:行 | 评论 | 后续修复 |
